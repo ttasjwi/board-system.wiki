@@ -14,16 +14,15 @@
 ### 성공 응답
 - JSON 형태로 제공
 - 필드
-  - `isSuccess`: API 성공 여부(true)
-  - `code`:
-  - `message`:
-  - `description`:
-  - `data.emailAvailable.email`: 
-  - `data.emailAvailable.isAvailable`:
-  - `data.emailAvailable.reasonCode`:
-  - `data.emailAvailable.message`:
-  - `data.emailAvailable.description`:
-
+  - `$.isSuccess`: API 성공 여부(true)
+  - `$.code`:
+  - `$.message`:
+  - `$.description`:
+  - `$.data.emailAvailable.email`: 
+  - `$.data.emailAvailable.isAvailable`:
+  - `$.data.emailAvailable.reasonCode`:
+  - `$.data.emailAvailable.message`:
+  - `$.data.emailAvailable.description`:
 
 ---
 

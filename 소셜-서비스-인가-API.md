@@ -15,7 +15,7 @@
 ---
 
 ### 성공 응답
-- 상태코드 : 302 Found
+- 상태코드 : 302 Found (리다이렉트)
 - 헤더 `Location: https://xxx.xxx.com` 형태의 응답이 전달
 
 ---

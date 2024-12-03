@@ -29,10 +29,10 @@
 ---
 
 ### 성공응답 유형
-- 성공 응답의 reasonCode 는 다음 유형이 있습니다.
-- "EmailAvailableCheck.Available": 이메일이 우리 서비스에서 사용 가능한 이메일일 때
-- "EmailAvailableCheck.Taken": 이메일의 포맷은 유효하지만 이미 다른 사용자에 의해 사용되고 있어 사용불가능한 이메일일 때
-- "EmailAvailableCheck.InvalidFormat": 이메일의 포맷이 유효하지 않을 때 
+이메일 유효성 확인 시, 성공응답은 reasonCode 형태로 전달됩니다. 이 reasonCode 는 다음 유형이 있습니다.
+- `EmailAvailableCheck.Available`: 이메일이 우리 서비스에서 사용 가능한 이메일일 때
+- `EmailAvailableCheck.Taken`: 이메일의 포맷은 유효하지만 이미 다른 사용자에 의해 사용되고 있어 사용불가능한 이메일일 때
+- `EmailAvailableCheck.InvalidFormat`: 이메일의 포맷이 유효하지 않을 때 
 
 ### 예외
 - 예외가 발생했을 때 `$.isSuccess` 값이 false 이고, 상태코드는 400번대 또는 500번대의 값이 전달됩니다.

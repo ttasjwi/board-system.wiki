@@ -8,7 +8,7 @@
 - path: `/api/v1/members/email-verification`
 - params : JSON 형태로 Body에 전송 필요
   - `email`: 인증의 대상이 되는 email(필수)
-  - `code`: 이메일을 통해 전달받은 이메일 인증코드(code)
+  - `code`: 이메일을 통해 전달받은 이메일 인증코드(필수)
 
 ---
 

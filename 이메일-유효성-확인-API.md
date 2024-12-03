@@ -8,7 +8,7 @@
 - path: `/api/v1/members/email-available`
 - params : 쿼리 파라미터 형태로 전송 필요
   - `email`: 유효성을 확인하고 싶은 이메일값(필수)
-- 예) `/api/v1/members1/email-available?email=ttasjwi920@gmail.com`
+- 예) `/api/v1/members/email-available?email=ttasjwi920@gmail.com`
 
 ---
 

@@ -6,7 +6,7 @@
 
 ### 요청
 - method: `GET`
-- path: `/api/v1/auth/oauth2/authorization/{providerId}
+- path: `/api/v1/auth/oauth2/authorization/{providerId}`
 - 경로 변수 : providerId(소셜서비스 제공자 식별자)
   - google (구글)
   - naver (네이버)

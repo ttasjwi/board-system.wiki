@@ -2,8 +2,11 @@
 ### 요청
 - method: GET
 - path: `/api/v1/members/email-available`
-- queryParameters
-  - email : 유효성 확인을 하고 싶은 이메일(필수)
+
+---
+
+### 요청 파라미터
+- 쿼리 파라미터 형태로 전송 필요
 
 
 ---

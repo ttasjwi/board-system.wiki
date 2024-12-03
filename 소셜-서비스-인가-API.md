@@ -6,10 +6,11 @@
 
 ### 요청
 - method: `GET`
-- path:
-  - `/api/v1/auth/oauth2/authorization/google` (구글 인가)
-  - `/api/v1/auth/oauth2/authorization/kakao` (카카오 인가)
-  - `/api/v1/auth/oauth2/authorization/naver` (네이버 인가)
+- path: `/api/v1/auth/oauth2/authorization/{providerId}
+- 경로 변수 : providerId(소셜서비스 제공자 식별자)
+  - google (구글)
+  - naver (네이버)
+  - kakao (카카오)
 
 ---
 
@@ -46,10 +47,6 @@
 ---
 
 ### 알려진 예외 code
-- `Error.NullArgument`: 특정 필드가 누락됐을 때
-  - refreshToken: 리프레시 토큰은 필수입니다.
-- `Error.InvalidRefreshTokenFormat`: 리프레시 토큰의 포맷이 유효하지 않음. 토큰값이 잘못됐거나 리프레시 토큰이 아님
-- `Error.RefreshTokenExpired`: 리프레시 토큰이 더 이상 유효하지 않을 때.
-
+- `Error.InvalidOAuth2ProviderId`: 경로변수의 소셜서비스 식별자가 올바르지 않을 때(google, kakao, naver 가 아닐 때)
 
 ---

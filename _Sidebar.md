@@ -1,3 +1,4 @@
+<h1><a href="https://github.com/ttasjwi/board-system/wiki" target="_blank">Home</h1>
 <h3>API 명세</h3>
 <ul>
   <li><a href="https://github.com/ttasjwi/board-system/wiki/%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9C%A0%ED%9A%A8%EC%84%B1-%ED%99%95%EC%9D%B8-API" target="_blank">이메일 유효성 확인</a></li>

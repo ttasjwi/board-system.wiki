@@ -5,7 +5,7 @@
 
 ### 요청
 - method: `POST`
-- path: `/api/v1/members/username-available`
+- path: `/api/v1/members/email-verification/start`
 - params : JSON 형태로 Body에 전송 필요
   - `email`: 인증의 대상이 되는 email(필수)
 

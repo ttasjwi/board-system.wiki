@@ -1,5 +1,15 @@
 <h3>API 명세</h3>
 <ul>
-  <li></li>
-  <li></li>
+  <li><a href="https://github.com/ttasjwi/board-system/wiki/%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9C%A0%ED%9A%A8%EC%84%B1-%ED%99%95%EC%9D%B8-API" target="_blank">이메일 유효성 확인</a></li>
+  <li><a href="https://github.com/ttasjwi/board-system/wiki/%EC%95%84%EC%9D%B4%EB%94%94-%EC%9C%A0%ED%9A%A8%EC%84%B1-%ED%99%95%EC%9D%B8-API" target="_blank">아이디 유효성 확인</a></li>
+  <li><a href="https://github.com/ttasjwi/board-system/wiki/%EC%95%84%EC%9D%B4%EB%94%94-%EC%9C%A0%ED%9A%A8%EC%84%B1-%ED%99%95%EC%9D%B8-API" target="_blank">닉네임 유효성 확인</a></li>
 </ul>
+
+- []()
+- [인증이메일 발송](https://github.com/ttasjwi/board-system/wiki/%EC%9D%B8%EC%A6%9D%EC%9D%B4%EB%A9%94%EC%9D%BC-%EB%B0%9C%EC%86%A1-API)
+- [이메일 인증](https://github.com/ttasjwi/board-system/wiki/%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9D%B8%EC%A6%9D-API)
+- [회원가입](https://github.com/ttasjwi/board-system/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-API)
+- [로그인](https://github.com/ttasjwi/board-system/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-API)
+- [토큰 재갱신](https://github.com/ttasjwi/board-system/wiki/%ED%86%A0%ED%81%B0-%EC%9E%AC%EA%B0%B1%EC%8B%A0-API)
+- [소셜 서비스 인가](https://github.com/ttasjwi/board-system/wiki/%EC%86%8C%EC%85%9C-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%9D%B8%EA%B0%80-API)
+- [소셜 로그인](https://github.com/ttasjwi/board-system/wiki/%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-API)

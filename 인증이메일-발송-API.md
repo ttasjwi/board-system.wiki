@@ -19,8 +19,8 @@
   - `$.code`: 성공 메시지 Code(문자열)
   - `$.message`: code 를 설명하는 간단한 사유 메시지(문자열)
   - `$.description`: reasonCode 를 설명하는 상세한 사유 메시지(문자열)
-  - `$.data.emailVerificationResult.email`: 발송 이메일 주소(사용자가 보낸 이메일 값과 같음)
-  - `$.data.emailVerificationResult.codeExpiresAt`: 이메일 인증을 위한 code 값이 만료되는 시각(유효한계시각)
+  - `$.data.emailVerificationStartResult.email`: 발송 이메일 주소(사용자가 보낸 이메일 값과 같음)
+  - `$.data.emailVerificationStartResult.codeExpiresAt`: 이메일 인증을 위한 code 값이 만료되는 시각(유효한계시각)
 
 ---
 

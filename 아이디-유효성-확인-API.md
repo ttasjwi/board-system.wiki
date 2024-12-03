@@ -20,7 +20,7 @@
   - `$.code`: 성공 메시지 Code(문자열)
   - `$.message`: code 를 설명하는 간단한 사유 메시지(문자열)
   - `$.description`: reasonCode 를 설명하는 상세한 사유 메시지(문자열)
-  - `$.data.usernameAvailable.email`: 전달받은 이메일 값(문자열)
+  - `$.data.usernameAvailable.username`: 전달받은 아이디 값(문자열)
   - `$.data.usernameAvailable.isAvailable`: 사용 가능하면 true, 사용 불가능하면 false
   - `$.data.usernameAvailable.reasonCode`: 아이디가 사용가능한지, 사용 불가능한 지, 그리고 왜 그러한 지를 Code 형태로 제공(문자열)
   - `$.data.usernameAvailable.message`: reasonCode 를 설명하는 간단한 사유 메시지(문자열)

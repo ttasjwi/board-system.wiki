@@ -29,6 +29,20 @@
 ---
 
 ### 예외
-- 예외가 발생했을 때
+- 예외가 발생했을 때 `$.isSuccess` 값이 false 이고, 상태코드는 400번대 또는 500번대의 값이 전달됩니다.
+- 예외는 `$.errors` 목록에 순서대로 제공됩니다
+- 각각의 예외는 code, message, description, source 필드를 가집니다.
+- 필드
+  - `$.isSuccess`: API 성공 여부(false)
+  - `$.code`:
+  - `$.message`:
+  - `$.description`:
+  - `$.source`:
+
+---
+
+### 알려진 예외 code
+- `Error.NullArgument` : 특정 필드가 누락됐을 때
+  - 현재 API는 이메일 검증을 필요로 하므로 email 이 필수입니다. 따라서 email 값이 누락되면 이 예외가 발생합니다.
 
 ---

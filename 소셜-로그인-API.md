@@ -1,5 +1,5 @@
 ### 개요
-- 이메일-패스워드 방식으로 로그인을 합니다.
+- 소셜 서비스를 통하여 우리 서비스에 로그인/회원가입/소셜연동 합니다.
 
 ---
 
@@ -24,19 +24,30 @@
   - `$.isSuccess`: API 성공 여부(부울, 여기서는 반드시 true로 제공됨)
   - `$.code`: 성공 메시지 Code(문자열)
   - `$.message`: code 를 설명하는 간단한 사유 메시지(문자열)
-  - `$.description`: reasonCode 를 설명하는 상세한 사유 메시지(문자열)
-  - `$.data.loginResult.accessToken`: 액세스토큰 값
-  - `$.data.loginResult.accessTokenExpiresAt`: 액세스토큰의 만료시각
-  - `$.data.loginResult.tokenType`: 액세스토큰의 유형(이 값을 Authorization 헤더의 첫 값으로 하고, 한 칸 뒤에 토큰 값을 보낼 것) 
-  - `$.data.loginResult.refreshToken`: 리프레시토큰 값
-  - `$.data.loginResult.refreshTokenExpiresAt`: 리프레시토큰의 만료시각
+  - `$.description`: code 를 설명하는 상세한 사유 메시지(문자열)
+  - `$.data.accessToken.tokenValue`: 액세스토큰 값
+  - `$.data.accessToken.tokenExpiresAt`: 액세스토큰의 만료시각
+  - `$.data.accessToken.tokenType`: 액세스토큰의 유형(이 값을 Authorization 헤더의 첫 값으로 하고, 한 칸 뒤에 토큰 값을 보낼 것) 
+  - `$.data.refreshToken.tokenValue`: 리프레시토큰 값
+  - `$.data.refreshToken.tokenExpiresAt`: 리프레시토큰의 만료시각
+  - `$.data.memberCreated`: 회원이 생성됐는 지 여부(부울, true 이면 회원이 가입된 것이고, false 이면 기존 회원)
+  - `$.data.createdMember`: 회원가입 됐다면, 회원가입의 정보가 이 객체를 통해 전달됨(회원가입되지 않았다면 null)
+    - `$.data.createdMember.memberId`: 가입된 회원의 고유 식별자(숫자)
+    - `$.data.createdMember.email`: 가입된 회원의 이메일
+    - `$.data.createdMember.username`: 가입된 회원의 아이디
+    - `$.data.createdMember.nickname`: 가입된 회원의 닉네임
+    - `$.data.createdMember.role`: 가입된 회원의 우리 서비스 역할명
+    - `$.data.createdMember.registeredAt`: 가입된 회원의 가입시점
 
 ---
 
 ### 성공 결과
-- 로그인 후, 액세스토큰 및 리프레시 토큰이 발급됩니다.
+- 소셜 로그인 후, 액세스토큰 및 리프레시 토큰이 발급됩니다.
 - 매 요청마다, 헤더로 `Authorization: <token_type> 액세스토큰` 을 보내면, 서비스 사용자 인증에 사용합니다.
 - 액세스토큰이 만료될 경우 리프레시 토큰을 가지고, 토큰 재갱신 API를 호출하면 액세스 토큰 재갱신에 사용할 수 있습니다.
+- 우리 서비스에 이미 소셜 연동이 되어 있는 회원일 경우, 그대로 로그인 처리됩니다.
+- 우리 서비스에 소셜 연동되어 있지 않지만, 같은 이메일의 회원이 찾아질 경우 소셜 연동이 추가되고 로그인처리 됩니다.
+- 우리 서비스에 소셜 연동되어 있지 않고, 같은 이메일의 회원이 없을 경우 소셜 연동이 추가되고 회원 가입된 뒤, 로그인처리 됩니다.
 
 ---
 
@@ -58,9 +69,3 @@
 ---
 
 ### 알려진 예외 code
-- `Error.NullArgument`: 특정 필드가 누락됐을 때
-  - email: 이메일은 필수입니다.
-  - password: 패스워드는 필수입니다
-- `Error.LoginFailure`: 로그인에 실패함(아이디 또는 패스워드가 잘못됨)
-
----

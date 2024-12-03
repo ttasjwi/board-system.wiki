@@ -2,7 +2,7 @@
 #### API 명세
 - [이메일 유효성 확인](https://github.com/ttasjwi/board-system/wiki/%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9C%A0%ED%9A%A8%EC%84%B1-%ED%99%95%EC%9D%B8-API)
 - [아이디 유효성 확인](https://github.com/ttasjwi/board-system/wiki/%EC%95%84%EC%9D%B4%EB%94%94-%EC%9C%A0%ED%9A%A8%EC%84%B1-%ED%99%95%EC%9D%B8-API)
-- 닉네임 유효성 확인
+- [닉네임 유효성 확인](https://github.com/ttasjwi/board-system/wiki/%EB%8B%89%EB%84%A4%EC%9E%84-%EC%9C%A0%ED%9A%A8%EC%84%B1-%ED%99%95%EC%9D%B8-API)
 - 인증이메일 발송
 - 이메일 인증
 - 회원가입

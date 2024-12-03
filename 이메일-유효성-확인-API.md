@@ -34,6 +34,8 @@
 - `EmailAvailableCheck.Taken`: 이메일의 포맷은 유효하지만 이미 다른 사용자에 의해 사용되고 있어 사용불가능한 이메일일 때
 - `EmailAvailableCheck.InvalidFormat`: 이메일의 포맷이 유효하지 않을 때 
 
+---
+
 ### 예외
 - 예외가 발생했을 때 `$.isSuccess` 값이 false 이고, 상태코드는 400번대 또는 500번대의 값이 전달됩니다.
 - 예외는 `$.errors` 목록에 순서대로 제공됩니다

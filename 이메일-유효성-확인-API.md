@@ -4,7 +4,7 @@
 ---
 
 ### 요청
-- method: GET
+- method: `GET`
 - path: `/api/v1/members/email-available`
 
 ---

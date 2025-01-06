@@ -10,7 +10,7 @@
 - [토큰 재갱신](https://github.com/ttasjwi/board-system/wiki/%ED%86%A0%ED%81%B0-%EC%9E%AC%EA%B0%B1%EC%8B%A0-API)
 - [소셜 서비스 인가](https://github.com/ttasjwi/board-system/wiki/%EC%86%8C%EC%85%9C-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%9D%B8%EA%B0%80-API)
 - [소셜 로그인](https://github.com/ttasjwi/board-system/wiki/%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-API)
-- [게시판 생성]
+- [게시판 생성](https://github.com/ttasjwi/board-system/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-%EC%83%9D%EC%84%B1)
 
 
 

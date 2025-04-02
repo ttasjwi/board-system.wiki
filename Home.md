@@ -1,4 +1,7 @@
 
+#### 프로젝트 관련
+- [프로젝트 기획](https://github.com/ttasjwi/board-system/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D)
+
 #### API 명세
 - [이메일 유효성 확인](https://github.com/ttasjwi/board-system/wiki/%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9C%A0%ED%9A%A8%EC%84%B1-%ED%99%95%EC%9D%B8-API)
 - [아이디 유효성 확인](https://github.com/ttasjwi/board-system/wiki/%EC%95%84%EC%9D%B4%EB%94%94-%EC%9C%A0%ED%9A%A8%EC%84%B1-%ED%99%95%EC%9D%B8-API)

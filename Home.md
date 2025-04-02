@@ -11,6 +11,13 @@
 
 ---
 
+#### 애플리케이션 기능 설계
+
+
+---
+
+#### 기타
+- AppDateTime
 
 #### API 명세
 - [이메일 유효성 확인](https://github.com/ttasjwi/board-system/wiki/%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9C%A0%ED%9A%A8%EC%84%B1-%ED%99%95%EC%9D%B8-API)

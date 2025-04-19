@@ -1,7 +1,7 @@
 
 #### 프로젝트 관련
 - [프로젝트 기획](https://github.com/ttasjwi/board-system/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D)
-
+- [애플리케이션 내부 아키텍처](https://github.com/ttasjwi/board-system/wiki/%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EB%82%B4%EB%B6%80-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 ---
 
 #### 프로젝트 설계

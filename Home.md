@@ -5,7 +5,19 @@
 ---
 
 #### 프로젝트 설계
-
+- 이메일 인증 기능 설계
+- 회원 가입 기능 설계
+- 로그인 기능 설계
+- 토큰 기반 인증/인가 기능 설계
+- 토큰 재갱신 기능 설계
+- 소셜로그인 기능 설계
+- 게시판 기능 설계
+- 게시글 카테고리 기능 설계
+- 게시글 기능 설계
+- 게시글 댓글 기능 설계
+- 게시글 좋아요 기능 설게
+- 게시글 조회수 기능 설계
+- 게시글 조회 기능 설계
 
 ---
 
@@ -27,20 +39,6 @@
 
 ---
 
-#### 애플리케이션 기능 설계
-- 회원
-  - 회원 요구사항
-  - 회원 테이블 설계
-  - 이메일 인증 요구사항
-  - 이메일 인증 설계
-  - 이메일 인증 구현
-  - 회원가입 기능 설계
-  - 회원가입 기능 구현
-  - 로그인 기능 설계
-  - 로그인 기능 구현
-
----
-
 #### DataBase
 
 ---
@@ -53,21 +51,6 @@
 
 #### 기타
 - AppDateTime
-
-#### API 명세
-- [이메일 유효성 확인](https://github.com/ttasjwi/board-system/wiki/%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9C%A0%ED%9A%A8%EC%84%B1-%ED%99%95%EC%9D%B8-API)
-- [아이디 유효성 확인](https://github.com/ttasjwi/board-system/wiki/%EC%95%84%EC%9D%B4%EB%94%94-%EC%9C%A0%ED%9A%A8%EC%84%B1-%ED%99%95%EC%9D%B8-API)
-- [닉네임 유효성 확인](https://github.com/ttasjwi/board-system/wiki/%EB%8B%89%EB%84%A4%EC%9E%84-%EC%9C%A0%ED%9A%A8%EC%84%B1-%ED%99%95%EC%9D%B8-API)
-- [인증이메일 발송](https://github.com/ttasjwi/board-system/wiki/%EC%9D%B8%EC%A6%9D%EC%9D%B4%EB%A9%94%EC%9D%BC-%EB%B0%9C%EC%86%A1-API)
-- [이메일 인증](https://github.com/ttasjwi/board-system/wiki/%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9D%B8%EC%A6%9D-API)
-- [회원가입](https://github.com/ttasjwi/board-system/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-API)
-- [로그인](https://github.com/ttasjwi/board-system/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-API)
-- [토큰 재갱신](https://github.com/ttasjwi/board-system/wiki/%ED%86%A0%ED%81%B0-%EC%9E%AC%EA%B0%B1%EC%8B%A0-API)
-- [소셜 서비스 인가](https://github.com/ttasjwi/board-system/wiki/%EC%86%8C%EC%85%9C-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%9D%B8%EA%B0%80-API)
-- [소셜 로그인](https://github.com/ttasjwi/board-system/wiki/%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-API)
-- [게시판 생성](https://github.com/ttasjwi/board-system/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-%EC%83%9D%EC%84%B1-API)
-
-
 
 ---
 
@@ -88,16 +71,7 @@
 - 게시판 권한 설정
 
 ##### 게시글
-- 게시글 작성
-- 게시글 조회
 - 게시글 검색
 
 ##### 댓글
-- 댓글 작성
 - 댓글 삭제
-
-##### 게시글 좋아요/싫어요
-- 게시글 추천
-- 게시글 싫어요
-- 게시글 추천 취소
-- 게시글 싫어요 취소

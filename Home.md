@@ -7,7 +7,7 @@
 #### 프로젝트 설계
 - [이메일 인증 기능 설계](https://github.com/ttasjwi/board-system/wiki/%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9D%B8%EC%A6%9D-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84)
 - [회원가입 기능 설계](https://github.com/ttasjwi/board-system/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84)
-- 로그인 기능 설계
+- [로그인 기능 설계]
 - 토큰 기반 인증/인가 기능 설계
 - 토큰 재갱신 기능 설계
 - 소셜로그인 기능 설계

@@ -10,11 +10,121 @@
 ---
 
 ## Spring Security 활용 인증
+![image](https://github.com/user-attachments/assets/e5aab4a5-c7a9-4301-bac0-d2ba415c85b5)
 
+- `spring-boot-starter-security` 를 추가하면 스프링부트가 서블릿 기반의 필터체인을 기본으로 등록해준다.
+- 개발자가 커스텀 설정을 통해 커스텀 시큐리티 필터체인을 빈등록하면, 이를 우선시하여 사용하게된다.
+
+```kotlin
+
+internal class AccessTokenAuthenticationFilter(
+    private val accessTokenParsePort: AccessTokenParsePort,
+    private val timeManager: TimeManager,
+) : OncePerRequestFilter() {
+
+    private val bearerTokenResolver: BearerTokenResolver = BearerTokenResolver()
+
+    public override fun doFilterInternal(
+        request: HttpServletRequest,
+        response: HttpServletResponse,
+        filterChain: FilterChain
+    ) {
+
+        // 이미 인증됐다면 통과
+        if (isAuthenticated()) {
+            filterChain.doFilter(request, response)
+            return
+        }
+
+        // 헤더를 통해 토큰을 가져옴. 없다면 통과
+        val tokenValue = bearerTokenResolver.resolve(request)
+        if (tokenValue == null) {
+            filterChain.doFilter(request, response)
+            return
+        }
+
+        // 토큰값을 통해 인증
+        val authentication = attemptAuthenticate(tokenValue)
+
+        // 인증 결과를 SecurityContextHolder 에 저장
+        saveAuthenticationToSecurityContextHolder(authentication)
+
+        // 통과
+        try {
+            filterChain.doFilter(request, response)
+        } finally {
+            SecurityContextHolder.getContextHolderStrategy().clearContext()
+        }
+    }
+
+    private fun isAuthenticated() = SecurityContextHolder.getContextHolderStrategy().context.authentication != null
+
+    private fun attemptAuthenticate(tokenValue: String): AuthUserAuthentication {
+        val accessToken = accessTokenParsePort.parse(tokenValue)
+        val currentTime = timeManager.now()
+        accessToken.throwIfExpired(currentTime)
+        return AuthUserAuthentication.from(accessToken.authUser)
+    }
+
+    private fun saveAuthenticationToSecurityContextHolder(authentication: AuthUserAuthentication) {
+        val securityContext = SecurityContextHolder.getContextHolderStrategy().createEmptyContext()
+        securityContext.authentication = authentication
+        SecurityContextHolder.getContextHolderStrategy().context = securityContext
+    }
+}
+```
+- 우리 서비스에서는 커스텀 필터인 AccessTokenAuthenticationFilter 를 스프링 시큐리티 필터체인에 추가하였다.
+- 이 곳에서 액세스토큰 기반의 인증을 이루어지게 하고, Spring Security 맥락에 맞게, SecurityContextHolder 에 사용자 인증 정보를 저장하게 한다.
+  - SecurityContextHolder 는 ThreadLocal 기반의 스레드 단위 인증 정보 저장소이다.
+  - 사용자 요청이 들어올 때마다 ThreadLocal 에 사용자 인증정보를 저장해두고 해당 요청-응답 사이클 내에서 인증정보를 사용할 수 있게한다.
 
 ---
 
 ## AOP 활용 인가
+```kotlin
+@Aspect
+class MethodAuthorizationAspect(
+    private val authUserLoader: AuthUserLoader
+) {
+
+    companion object {
+        private val ADMIN_ROLES = listOf(Role.ADMIN, Role.ROOT)
+    }
+
+    @Before("@annotation(com.ttasjwi.board.system.common.annotation.auth.PermitAll)")
+    fun checkPermitAll() {
+
+    }
+
+    @Before("@annotation(com.ttasjwi.board.system.common.annotation.auth.RequireAuthenticated)")
+    fun checkAuthenticated() {
+        authUserLoader.loadCurrentAuthUser() ?: throw UnauthenticatedException()
+    }
+
+    @Before("@annotation(com.ttasjwi.board.system.common.annotation.auth.RequireAdminRole)")
+    fun checkAdminRole() {
+        val authUser = authUserLoader.loadCurrentAuthUser() ?: throw UnauthenticatedException()
+
+        if (authUser.role !in ADMIN_ROLES) {
+            throw AccessDeniedException()
+        }
+    }
+
+    @Before("@annotation(com.ttasjwi.board.system.common.annotation.auth.RequireRootRole)")
+    fun checkRootRole() {
+        val authUser = authUserLoader.loadCurrentAuthUser() ?: throw UnauthenticatedException()
+
+        if (authUser.role != Role.ROOT) {
+            throw AccessDeniedException()
+        }
+    }
+}
+```
+- 각 API 마다, 사용자의 권한을 통제해야하는 경우가 있다.
+- 어떤 API는 인증된 사용자만 접근 가능하고, 어떤 API는 누구나 접근 가능해야하고, 어떤 API는 관리자만 접근 가능해야한다.
+- 하지만 이런 로직을 각 컨트롤러에서 직접 구현하는 것은 불편하고, 비슷한 로직을 여러 곳에서 공통적으로 요청 처리 전에 처리해야한다.
+- 이런 공통 횡단관심사를 해결하기 위해 `spring-boot-starter-aop` 에서 제공하는 AOP 기능을 활용하여 인가작업을 처리했다.
+
 
 
 ---

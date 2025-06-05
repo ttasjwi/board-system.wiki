@@ -14,7 +14,7 @@
 - [소셜 로그인 기능 설계 ‐ (2) 소셜 로그인](https://github.com/ttasjwi/board-system/wiki/%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84-%E2%80%90-(2)-%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 - [게시판 기능 설계](https://github.com/ttasjwi/board-system/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84)
 - [게시글 카테고리 기능 설계](https://github.com/ttasjwi/board-system/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84)
-- 게시글 기능 설계
+- [게시글 기능 설계](https://github.com/ttasjwi/board-system/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84)
 - 게시글 댓글 기능 설계
 - 게시글 좋아요 기능 설게
 - 게시글 좋아요수 동시성 문제 해결

@@ -4,7 +4,7 @@
 - [애플리케이션 내부 아키텍처](https://github.com/ttasjwi/board-system/wiki/%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EB%82%B4%EB%B6%80-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 ---
 
-#### 프로젝트 설계
+#### 프로젝트 설계 및 구현
 - [이메일 인증 기능 설계](https://github.com/ttasjwi/board-system/wiki/%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9D%B8%EC%A6%9D-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84)
 - [회원가입 기능 설계](https://github.com/ttasjwi/board-system/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84)
 - [로그인 기능 설계(토큰 방식)](https://github.com/ttasjwi/board-system/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84(%ED%86%A0%ED%81%B0%EB%B0%A9%EC%8B%9D))

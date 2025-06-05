@@ -5,3 +5,10 @@
 - 막상 API 명세를 전달하더라도, 에상치 못 한 이유 등으로 명세는 자주 변경되어야한다.
   - 실제 API 사양과 API 명세 사이의 불일치가 발생하기 쉽다.
 
+## 문제 상황
+![image](https://github.com/user-attachments/assets/805e12ef-d45d-483b-86c6-925f383cb4a5)
+
+- 예시로 github wiki 를 활용하여 API 명세를 작성한 경우이다.
+  - 이 당시 회원가입 api의 엔드포인트는 "/api/v1/members" 였다.
+- 그러나 시간이 경과하면서 회원 가입 엔드포인트는 "/api/v1/users" 로 변경되었다.
+- 그러나 API 명세는 수정되지 않아서 그대로 "/api/v1/members" 로 기재되어있다.

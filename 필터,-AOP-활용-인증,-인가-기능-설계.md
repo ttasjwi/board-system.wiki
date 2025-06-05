@@ -137,6 +137,6 @@ class MethodAuthorizationAspect(
   - 예) 로직 시작 전에 트랜잭션 시작, 종료 후에 커밋/롤백
   - 예) 로직 시작 전에 로깅 시작, 종료 후에 로깅 종료
   - 예) 로직 시작 전에 사용자 접근 권한 체크
-- `spring-boot-starter-aop` 의존성을 추가하면, Spring은 **빈 후처리기(BeanPostProcessor)**를 통해 개발자의 부가 로직(Advice)과 핵심 로직을 조합한 프록시 객체를 생성해 빈으로 등록한다. 이 프록시 객체는 Advice를 로직 실행 전후에 자동으로 실행시켜준다.
+- `spring-boot-starter-aop` 의존성을 추가하면, Spring은 **빈 후처리기(BeanPostProcessor)** 를 통해 개발자의 부가 로직(Advice)과 핵심 로직을 조합한 프록시 객체를 생성해 빈으로 등록한다. 이 프록시 객체는 Advice를 로직 실행 전후에 자동으로 실행시켜준다.
 
 ---

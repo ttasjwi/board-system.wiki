@@ -130,6 +130,13 @@ class MethodAuthorizationAspect(
 ---
 
 ## AOP란?
+![image](https://github.com/user-attachments/assets/5fefc9b8-b894-443c-aa35-e1d0162003b3)
 
+- **AOP(관점 지향 프로그래밍)**은 여러 함수에서 공통적으로 관심을 갖는 **횡단 관심사(Cross-Cutting Concerns)**를 핵심 비즈니스 로직과 분리하여 모듈화할 수 있는 프로그래밍 방법론이다.
+- 핵심 로직의 코드를 복잡하게 만들지 않고도, 트랜잭션 처리, 로깅, 보안 검사와 같은 공통적인 부가 기능을 손쉽게 추가할 수 있다.
+  - 예) 로직 시작 전에 트랜잭션 시작, 종료 후에 커밋/롤백
+  - 예) 로직 시작 전에 로깅 시작, 종료 후에 로깅 종료
+  - 예) 로직 시작 전에 사용자 접근 권한 체크
+- `spring-boot-starter-aop` 의존성을 추가하면, Spring은 **빈 후처리기(BeanPostProcessor)**를 통해 개발자의 부가 로직(Advice)과 핵심 로직을 조합한 프록시 객체를 생성해 빈으로 등록한다. 이 프록시 객체는 Advice를 로직 실행 전후에 자동으로 실행시켜준다.
 
 ---

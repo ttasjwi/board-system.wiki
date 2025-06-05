@@ -33,10 +33,68 @@
   - 자동화된 UI 문서 제공 (Swagger UI). 아래에서 후술할 Spring Rest Docs 와 비교했을 때 UI가 깔끔한 편이다.
   - 테스트 코드와는 전혀 연동되지 않기 때문에, 실제 동작과 Swagger 문서 간의 불일치가 발생할 수 있다.
 - Spring Rest Docs
-  ![image](https://github.com/user-attachments/assets/84675bfe-13ca-4f2c-8477-e3edad3487ba)
   - 테스트 코드 기반의 API 명세 작성
     - API 명세와 실제 동작이 반드시 일치하도록 강제할 수 있음.
     - 정확성 보장: 테스트 통과하지 않으면 문서가 생성되지 않음
   - 애플리케이션 코드에 문서화를 위한 어노테이션이 거의 필요 없음.
   - 문서 결과물은 HTML이나 Asciidoc 기반으로 직접 보기엔 Swagger UI보다 가독성이 낮을 수 있음.
 
+---
+
+## 결정
+- 우리 서비스에서는 Spring Rest Docs 방식으로 API 명세를 작성하기로 한다.
+- 가독성 등의 문제가 있지만, API 명세와 실제 동작이 반드시 일치하도록 강제할 수 있다는 점이 매우 큰 강점으로 다가왔다.
+
+---
+
+## 적용과정
+```kotlin
+  mockMvc
+            .perform(
+                request(HttpMethod.POST, urlPattern, articleId)
+                    .header("Authorization", "Bearer ${accessToken.tokenValue}")
+            )
+            .andExpectAll(
+                status().isCreated,
+                jsonPath("$.articleLikeId").value(response.articleLikeId),
+                jsonPath("$.articleId").value(response.articleId),
+                jsonPath("$.userId").value(response.userId),
+                jsonPath("$.createdAt").value("2025-01-01T00:18:00+09:00"),
+            )
+            .andDocument(
+                identifier = "article-like-create-success",
+                requestHeaders(
+                    HttpHeaders.AUTHORIZATION
+                            headerMeans "인증에 필요한 토큰('Bearer [액세스토큰]' 형태)"
+                            example "Bearer 액세스토큰",
+                ),
+                pathParameters(
+                    "articleId"
+                            paramMeans "게시글 식별자"
+                            constraint "실제 게시글이 존재해야함."
+                ),
+                responseBody(
+                    "articleLikeId"
+                            type STRING
+                            means "게시글 좋아요 식별자(Id)",
+                    "articleId"
+                            type STRING
+                            means "게시글 식별자(Id)",
+```
+- 테스트코드 통과후, API 명세 작성 로직도 추가적으로 작성하면 된다. (spring-rest-docs 의존성 필요)
+- 명세를 위한 snippet 파일들이 이 과정에서 만들어진다.
+
+![image](https://github.com/user-attachments/assets/99cc86ad-eb31-412a-9236-3bef05bdd6a5)
+
+- 테스트코드 통과 후에 만들어지는 snippet 파일들을 adoc 파일에서 조합해서, API 명세 구성에 사용할 수 있다.
+-  asciidoctor 플러그인을 활용해 adoc 파일을 HTML 파일로 변환한다. (gradle 에서 빌드 후에 기술하여, 자동 문서화 할 수 있도록 설정 가능)
+
+---
+
+## 성과
+![image](https://github.com/user-attachments/assets/dffeae44-ffcb-489e-9703-6d28e20267a8)
+
+- 테스트 코드 기반의 API 명세가 간단하게 만들어질 수 있었다.
+- 실제 API 사양과 API 명세 사이의 불일치를 해결할 수 있었다.
+
+---

@@ -9,7 +9,7 @@
 - [회원가입 기능 설계](https://github.com/ttasjwi/board-system/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84)
 - [로그인 기능 설계(토큰 방식)](https://github.com/ttasjwi/board-system/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84(%ED%86%A0%ED%81%B0%EB%B0%A9%EC%8B%9D))
 - [필터, AOP 활용 인증, 인가 기능 설계](https://github.com/ttasjwi/board-system/wiki/%ED%95%84%ED%84%B0,-AOP-%ED%99%9C%EC%9A%A9-%EC%9D%B8%EC%A6%9D,-%EC%9D%B8%EA%B0%80-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84)
-- 토큰 재갱신 기능 설계
+- [토큰 재갱신 기능 설계](https://github.com/ttasjwi/board-system/wiki/%ED%86%A0%ED%81%B0-%EC%9E%AC%EA%B0%B1%EC%8B%A0-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84)
 - 소셜로그인 기능 설계
 - 게시판 기능 설계
 - 게시글 카테고리 기능 설계

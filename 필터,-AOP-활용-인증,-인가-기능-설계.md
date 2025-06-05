@@ -140,3 +140,22 @@ class MethodAuthorizationAspect(
 - `spring-boot-starter-aop` 의존성을 추가하면, Spring은 **빈 후처리기(BeanPostProcessor)** 를 통해 개발자의 부가 로직(Advice)과 핵심 로직을 조합한 프록시 객체를 생성해 빈으로 등록한다. 이 프록시 객체는 Advice를 로직 실행 전후에 자동으로 실행시켜준다.
 
 ---
+
+## Spring AOP 용어
+- `@Aspect`는 **Spring AOP에서 Aspect(관점)** 를 정의할 때 사용하는 애너테이션이다.
+- 즉, `@Aspect`는 **하나 이상의 Advice(부가 로직)** 와 **Pointcut(적용 지점)** 을 포함하는 모듈이라는 점을 알리는 마커 어노테이션이다.
+- 주요 용어
+<html>
+<body>
+<!--StartFragment-->
+용어 | 설명 | 예시 또는 관계
+-- | -- | --
+Aspect | 부가 기능(Advice) + 포인트컷(Pointcut)을 함께 묶은 모듈 | @Aspect 클래스
+Advice | 실제 실행될 부가 로직 | @Before, @After, @Around 등
+Pointcut | Advice가 어디에 적용될지 결정하는 조건 | execution(* com.example..*(..))
+JoinPoint | Advice가 적용될 수 있는 실제 실행 지점 | 메서드 실행 시점 등
+Advisor | Spring AOP 내부 개념으로, Pointcut + Advice를 함께 포함한 객체 (프록시를 만들 때 사용됨) | 내부적으로 Spring이 사용하는 구
+
+<!--EndFragment-->
+</body>
+</html>

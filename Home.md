@@ -19,7 +19,7 @@
 - [게시글 좋아요 기능 설게](https://github.com/ttasjwi/board-system/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A2%8B%EC%95%84%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B2%8C)
 - 게시글 좋아요수 동시성 문제 해결
 - [게시글 조회수 기능 설계](https://github.com/ttasjwi/board-system/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A1%B0%ED%9A%8C%EC%88%98-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84)
-- 게시글 조회 기능 설계
+- [게시글 조회 기능 설계](https://github.com/ttasjwi/board-system/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A1%B0%ED%9A%8C-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84)
 
 ---
 

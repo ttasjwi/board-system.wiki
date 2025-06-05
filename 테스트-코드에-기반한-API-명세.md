@@ -33,6 +33,7 @@
   - 자동화된 UI 문서 제공 (Swagger UI). 아래에서 후술할 Spring Rest Docs 와 비교했을 때 UI가 깔끔한 편이다.
   - 테스트 코드와는 전혀 연동되지 않기 때문에, 실제 동작과 Swagger 문서 간의 불일치가 발생할 수 있다.
 - Spring Rest Docs
+  ![image](https://github.com/user-attachments/assets/84675bfe-13ca-4f2c-8477-e3edad3487ba)
   - 테스트 코드 기반의 API 명세 작성
     - API 명세와 실제 동작이 반드시 일치하도록 강제할 수 있음.
     - 정확성 보장: 테스트 통과하지 않으면 문서가 생성되지 않음

@@ -20,7 +20,7 @@
 - [게시글 좋아요 수 동시성 문제 해결](https://github.com/ttasjwi/board-system/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%88%98-%EB%8F%99%EC%8B%9C%EC%84%B1-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)
 - [게시글 조회수 기능 설계(+ 어뷰징 방지)](https://github.com/ttasjwi/board-system/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A1%B0%ED%9A%8C%EC%88%98-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84(--%EC%96%B4%EB%B7%B0%EC%A7%95-%EB%B0%A9%EC%A7%80))
 - [게시글 조회 기능 설계](https://github.com/ttasjwi/board-system/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A1%B0%ED%9A%8C-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84)
-- [테스트 코드에 기반한 API 명세]
+- [테스트 코드에 기반한 API 명세](https://github.com/ttasjwi/board-system/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C%EC%97%90-%EA%B8%B0%EB%B0%98%ED%95%9C-API-%EB%AA%85%EC%84%B8)
 
 ---
 

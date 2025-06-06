@@ -117,8 +117,15 @@
   - article-read-application-service : 애플리케이션 서비스 구현
   - article-read-application-output-port : 외부기술 연결 포트
   - article-read-domain : 도메인 지식, 정책
-- board-system-email-sender: 이메일 발송처리 (이벤트 구독, 이메일 발송 외부 기술)
+- board-system-email-sender: 이메일 발송처리 (이벤트 구독, 이메일 발송 외부 기술)  
   ![image](https://github.com/user-attachments/assets/ade6fc4a-92bd-43aa-97b2-e192dd9daf3d)
+- board-system-infrastructure: 외부기술
+  ![image](https://github.com/user-attachments/assets/16f5a187-55ae-480e-bbd6-7d7295d89420)
+  - database-adapter: 관계형 데이터베이스 접근기술
+  - event-publisher : 애플리케이션 내부 이벤트 발행기
+  - jwt : 액세스토큰/리프레시토큰 JWT 기술 처리
+  - redis-adapter: Redis 접근기술
+  - web-support: 웹 관련 공통 기술(인증/인가, 예외 API, 로케일, 메시지)
 
 
 ---

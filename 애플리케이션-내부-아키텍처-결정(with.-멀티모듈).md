@@ -75,7 +75,14 @@
   - user-email-format-validate-adapter: 사용자 이메일주소 포맷 검증기[외부기술]
   - user-oauth2-client-adapter: OAuth2 관련 설정, 소셜서비스 토큰/사용자정보 획득 기능 구현[외부 기술]
   - user-password-adapter: 패스워드 인코딩 기술[외부 기술]
-- board-article: 게시글  
+- board-system-board: 게시판  
+  ![image](https://github.com/user-attachments/assets/f874a756-1e46-496f-8ebd-265ac0473de6)
+  - board-web-adapter : 웹 API 진입점 (표현계층)
+  - board-application-input-port : 애플리케이션 서비스 진입점(인터페이스)
+  - board-application-service : 애플리케이션 서비스 구현
+  - board-application-output-port : 외부기술 연결 포트
+  - board-domain : 도메인 지식, 정책
+- board-system-article: 게시글  
   ![image](https://github.com/user-attachments/assets/8fe99a93-3fa4-4936-9394-27f16494f317)
   - article-web-adapter : 웹 API 진입점 (표현계층)
   - article-application-input-port : 애플리케이션 서비스 진입점(인터페이스)

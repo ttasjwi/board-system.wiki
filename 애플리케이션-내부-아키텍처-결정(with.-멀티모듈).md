@@ -79,7 +79,13 @@
   - article-comment-application-service : 애플리케이션 서비스 구현
   - article-comment-application-output-port : 외부기술 연결 포트
   - article-comment-domain : 도메인 지식, 정책
-
+- board-system-article-like : 게시글 좋아요  
+  ![image](https://github.com/user-attachments/assets/84163b7a-6e22-4eec-9d94-d20664c24903)
+  - article-like-web-adapter : 웹 API 진입점 (표현계층)
+  - article-like-application-input-port : 애플리케이션 서비스 진입점(인터페이스)
+  - article-like-application-service : 애플리케이션 서비스 구현
+  - article-like-application-output-port : 외부기술 연결 포트
+  - article-like-domain : 도메인 지식, 정책
 
 ---
 

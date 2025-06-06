@@ -39,14 +39,13 @@
 ---
 
 ### AWS 환경 구성
-- VPC
 - EC2
 - RDS
 - ElastiCache
 
 ---
 
-### Https 적용 
+### Https 적용
 
 
 ---

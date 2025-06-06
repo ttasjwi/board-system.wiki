@@ -65,6 +65,16 @@
   - id-generator: 식별자 생성기(snowflake)
   - logger : 로깅
   - token : 액세스토큰/리프레시토큰 도메인 지식, 외부 기술 연결 포트
+- board-system-user: 사용자  
+  ![image](https://github.com/user-attachments/assets/0d142b4b-bf24-46f1-b8ae-0b6f3b5a285e)
+  - user-web-adapter : 웹 API 진입점 (표현계층)
+  - user-application-input-port : 애플리케이션 서비스 진입점(인터페이스)
+  - user-application-service : 애플리케이션 서비스 구현
+  - user-application-output-port : 외부기술 연결 포트
+  - user-domain : 도메인 지식, 정책
+  - user-email-format-validate-adapter: 사용자 이메일주소 포맷 검증기[외부기술]
+  - user-oauth2-client-adapter: OAuth2 관련 설정, 소셜서비스 토큰/사용자정보 획득 기능 구현[외부 기술]
+  - user-password-adapter: 패스워드 인코딩 기술[외부 기술]
 - board-article: 게시글  
   ![image](https://github.com/user-attachments/assets/8fe99a93-3fa4-4936-9394-27f16494f317)
   - article-web-adapter : 웹 API 진입점 (표현계층)

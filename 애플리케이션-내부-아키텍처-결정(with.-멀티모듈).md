@@ -54,10 +54,24 @@
 
 ---
 
-
-
-
 ## 모듈 구성
+![image](https://github.com/user-attachments/assets/1f109f8c-9303-4514-a723-8b4a172e449c)
+
+- board-system-app : 실행 모듈 (설정 구성)
+- board-system-common
+  - core : 공통기능, 외부 기술 연결 포트
+  - data-serializer : 데이터 직렬화(JSON)
+  - id-generator: 식별자 생성기(snowflake)
+  - logger : 로깅
+  - token : 액세스토큰/리프레시토큰 도메인 지식, 외부 기술 연결 포트
+- board-article: 게시글  
+  ![image](https://github.com/user-attachments/assets/8fe99a93-3fa4-4936-9394-27f16494f317)
+  - article-web-adapter : 웹 API 진입점 (표현계층)
+  - article-application-input-port : 애플리케이션 서비스 진입점(인터페이스)
+  - article-application-service : 애플리케이션 서비스 구현
+  - article-application-output-port : 외부기술 연결 포트
+  - article-domain : 도메인 지식, 정책
+
 - common
 - board-system-user : 사용자/인증 처리
 - board-system-board : 게시판 처리

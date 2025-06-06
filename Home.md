@@ -22,6 +22,12 @@
 - [게시글 조회수 기능 설계(+ 어뷰징 방지)](https://github.com/ttasjwi/board-system/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A1%B0%ED%9A%8C%EC%88%98-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84(--%EC%96%B4%EB%B7%B0%EC%A7%95-%EB%B0%A9%EC%A7%80))
 - [게시글 조회 기능 설계](https://github.com/ttasjwi/board-system/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A1%B0%ED%9A%8C-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84)
 
+---
+
+
+#### DevOps
+- [애플리케이션 외부 아키텍처(with. AWS)](https://github.com/ttasjwi/board-system/wiki/%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EC%99%B8%EB%B6%80-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98(with.-AWS))
+- [GitHub Actions를 활용한 지속적 통합, 지속적 배포(with. Docker)](https://github.com/ttasjwi/board-system/wiki/GitHub-Actions%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%A7%80%EC%86%8D%EC%A0%81-%ED%86%B5%ED%95%A9,-%EC%A7%80%EC%86%8D%EC%A0%81-%EB%B0%B0%ED%8F%AC(with.-Docker))
 
 ---
 
@@ -30,12 +36,6 @@
 - 데이터베이스 인덱스
 - 쿼리 개선
 - 레디스 캐싱 활용
-
----
-
-#### DevOps
-- [애플리케이션 외부 아키텍처(with. AWS)](https://github.com/ttasjwi/board-system/wiki/%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EC%99%B8%EB%B6%80-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98(with.-AWS))
-- [GitHub Actions를 활용한 지속적 통합, 지속적 배포(with. Docker)](https://github.com/ttasjwi/board-system/wiki/GitHub-Actions%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%A7%80%EC%86%8D%EC%A0%81-%ED%86%B5%ED%95%A9,-%EC%A7%80%EC%86%8D%EC%A0%81-%EB%B0%B0%ED%8F%AC(with.-Docker))
 
 ---
 

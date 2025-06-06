@@ -73,18 +73,14 @@
   - article-application-service : 애플리케이션 서비스 구현
   - article-application-output-port : 외부기술 연결 포트
   - article-domain : 도메인 지식, 정책
-- board-system-article-comment: 게시글 댓글
+- board-system-article-comment: 게시글 댓글  
   ![image](https://github.com/user-attachments/assets/245ba133-a8c4-4bf2-8d3c-7e0193a6a93b)
+  - article-comment-web-adapter : 웹 API 진입점 (표현계층)
+  - article-comment-application-input-port : 애플리케이션 서비스 진입점(인터페이스)
+  - article-comment-application-service : 애플리케이션 서비스 구현
+  - article-comment-application-output-port : 외부기술 연결 포트
+  - article-comment-domain : 도메인 지식, 정책
 
-- common
-- board-system-user : 사용자/인증 처리
-- board-system-board : 게시판 처리
-- board-system-article : 게시글 생성/수정/삭제 처리
-- board-system-emailsend : 이메일 발송
-- board-system-article-read : 게시글 조회
-- board-system-article-view : 게시글 조회수 처리
-- board-system-article-like : 게시글 좋아요/싫어요 처리
-- board-system-article-comment: 게시글 댓글 처리
 
 ---
 

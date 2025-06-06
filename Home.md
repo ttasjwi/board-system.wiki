@@ -41,7 +41,7 @@
 
 #### 기타
 - AppDateTime
-- snowflake 기반 Id 생성
+- [snowflake 기반 Id 생성](https://github.com/ttasjwi/board-system/wiki/snowflake-%EA%B8%B0%EB%B0%98-Id-%EC%83%9D%EC%84%B1)
 - [테스트 코드에 기반한 API 명세](https://github.com/ttasjwi/board-system/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C%EC%97%90-%EA%B8%B0%EB%B0%98%ED%95%9C-API-%EB%AA%85%EC%84%B8)
 - 커스텀 예외
 - 메시지/국제화

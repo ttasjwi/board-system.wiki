@@ -133,30 +133,5 @@
 ---
 
 ## 모듈간 관계
-```
-                    [ user-web-adapter ]
-                            |
-                   (input-port 인터페이스 의존)
-                            ↓
-               [ user-application-input-port ]
-                            ↑
-                       (구현 제공)
-                            |
-                 [ user-application-service ]
-                            |
-        ┌─────────── 인터페이스 의존 ───────────┐
-        ↓                                       ↓
-[user-application-output-port]         [ user-domain ] (순수 핵심 모델/정책)
-        ↑
-  (구현체들)
-        ↑
-[user-database-adapter], [user-redis-adapter], ...
-```
+![image](https://github.com/user-attachments/assets/2bb83336-0fcd-43de-bba3-f60040474b8e)
 
-- `user-web-adapter` : 사용자의 web 요청을 받고, 이를 기반으로 application-input-port 를 호출하여 요청 처리, 응답 반환
-- `user-application-input-port` : application 진입점
-- `user-application-service` : input-port 인터페이스 구현. output-port 를 통해 외부 의존성을 의존, domain 계층을 통해 핵심 규칙
-- `user-application-output-port` : domain 을 의존하면서, application-service 에서 필요한 외부 의존성 인터페이스 모음
-- `user-domain` : 사용자 관련 도메인 모델, 예외, 정책
-- `user-database-adapter` : 관계형 데이터베이스 연동 (output-port 의 저장 기능 인터페이스 일부 구현)
-- `user-redis-adapter` : 레디스 연동(output-port 의 저장 기능 인터페이스 일부 구현)

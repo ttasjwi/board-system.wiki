@@ -28,6 +28,9 @@
 ---
 
 ## GitHub Actions 프로세스
+![image](https://github.com/user-attachments/assets/4cbd111f-d370-424b-99fb-b1613ee840d6)
+
+
 - PR 브랜치 커밋 추가 -> 빌드테스트
 - PR 브랜치 -> master 브랜치 병합시 자동 배포
   - 빌드된 jar 파일을 기반으로 Docker 이미지 구성

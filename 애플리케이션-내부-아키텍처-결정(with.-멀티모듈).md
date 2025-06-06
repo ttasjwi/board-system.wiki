@@ -103,7 +103,7 @@
   - article-like-application-service : 애플리케이션 서비스 구현
   - article-like-application-output-port : 외부기술 연결 포트
   - article-like-domain : 도메인 지식, 정책
-- board-system-article-view : 게시글 조회수 처리
+- board-system-article-view : 게시글 조회수 처리  
   ![image](https://github.com/user-attachments/assets/053ad7cd-2f55-4daf-abc3-a03a673e36f0)
   - article-view-web-adapter : 웹 API 진입점 (표현계층)
   - article-view-application-input-port : 애플리케이션 서비스 진입점(인터페이스)

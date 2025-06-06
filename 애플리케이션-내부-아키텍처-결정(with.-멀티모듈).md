@@ -58,8 +58,9 @@
 ![image](https://github.com/user-attachments/assets/1f109f8c-9303-4514-a723-8b4a172e449c)
 
 - board-system-app : 실행 모듈 (설정 구성)
-- board-system-common
-  - core : 공통기능, 외부 기술 연결 포트
+- board-system-common  
+  ![image](https://github.com/user-attachments/assets/a39a1704-59ec-45a5-82bd-23dda84b665f)
+  - core : 공통 코어 지식 및 기능(전 계층 공용), 외부 기술 연결 포트
   - data-serializer : 데이터 직렬화(JSON)
   - id-generator: 식별자 생성기(snowflake)
   - logger : 로깅

@@ -24,3 +24,10 @@
 ## 기술 선택
 - 우리 서비스에서는 GitHub Actions 를 사용하기로 한다.
 - Jenkins 를 사용하는 것은 성능상 이점이 있지만, Jenkins 서버를 별도로 운영할 비용이 부족하다.
+
+---
+
+## GitHub Actions 프로세스
+- 빌드테스트
+- 자동 배포
+  - Docker Hub에 Push

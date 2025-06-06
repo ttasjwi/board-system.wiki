@@ -117,6 +117,8 @@
   - article-read-application-service : 애플리케이션 서비스 구현
   - article-read-application-output-port : 외부기술 연결 포트
   - article-read-domain : 도메인 지식, 정책
+- board-system-email-sender: 이메일 발송처리 (이벤트 구독, 이메일 발송 외부 기술)
+  ![image](https://github.com/user-attachments/assets/ade6fc4a-92bd-43aa-97b2-e192dd9daf3d)
 
 
 ---

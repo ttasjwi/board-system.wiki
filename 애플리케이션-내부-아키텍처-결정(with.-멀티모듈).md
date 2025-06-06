@@ -110,7 +110,7 @@
   - article-view-application-service : 애플리케이션 서비스 구현
   - article-view-application-output-port : 외부기술 연결 포트
   - article-view-domain : 도메인 지식, 정책
-- board-system-article-read : 게시글 조회 특화
+- board-system-article-read : 게시글 조회 특화  
   ![image](https://github.com/user-attachments/assets/0f4c451f-5cdf-4dc4-8ea1-678fff9cb6eb)
   - article-read-web-adapter : 웹 API 진입점 (표현계층)
   - article-read-application-input-port : 애플리케이션 서비스 진입점(인터페이스)

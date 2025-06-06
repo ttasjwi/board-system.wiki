@@ -51,6 +51,7 @@
   - 애플리케이션 계층에서는 영속성 계층의 지식을 모르게 함을 강제한다.
   - 게시글 맥락은 게시글 좋아요에 대한 지식을 모르게 함을 강제한다.
   - 게시글 댓글 맥락은 게시글 좋아요에 대한 지식을 모르게 함을 강제한다.
+- 향후 서비스 규모가 커졌을 때, 모듈 단위로 서비스를 독립, 분리시키기 쉬워진다.
 
 ---
 
@@ -72,6 +73,8 @@
   - article-application-service : 애플리케이션 서비스 구현
   - article-application-output-port : 외부기술 연결 포트
   - article-domain : 도메인 지식, 정책
+- board-system-article-comment: 게시글 댓글
+  ![image](https://github.com/user-attachments/assets/245ba133-a8c4-4bf2-8d3c-7e0193a6a93b)
 
 - common
 - board-system-user : 사용자/인증 처리

@@ -48,3 +48,6 @@
 - [멀티모듈에서의 테스트 픽스쳐 재사용성을 위한 java-fixtures 플러그인 활용](https://github.com/ttasjwi/board-system/wiki/%EB%A9%80%ED%8B%B0%EB%AA%A8%EB%93%88%EC%97%90%EC%84%9C%EC%9D%98-%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%94%BD%EC%8A%A4%EC%B3%90-%EC%9E%AC%EC%82%AC%EC%9A%A9%EC%84%B1%EC%9D%84-%EC%9C%84%ED%95%9C-java%E2%80%90fixtures-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8-%ED%99%9C%EC%9A%A9)
 
 ---
+
+#### 그외 시도
+- 쿠버네티스, EKS

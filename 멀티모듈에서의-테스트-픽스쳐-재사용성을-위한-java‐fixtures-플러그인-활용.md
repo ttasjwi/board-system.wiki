@@ -40,6 +40,13 @@ fun userFixture(
   
 ---
 
+## 시도 : 각 모듈에서 중복 픽스쳐 정의하기
+- user-domain 의 test 소스셋에서 픽스쳐를 정의
+- user-application-service에서 픽스쳐를 정의 (중복 코드)
+- 일단 테스트는 잘 작동하겠지만, 픽스쳐가 중복되고 향후 픽스쳐 사양이 바뀌거나 하면 여러번 코드를 고쳐야한다.
+
+---
+
 ## 시도 : 별도의 외부 모듈에서 테스트 픽스쳐를 만들어서 공유하게 하는 방법
 - user-domain 에서 도메인 개념을 정의
 - user-domain-fixture 모듈을 만들어 여기서 테스트 픽스쳐를 선언
@@ -47,8 +54,6 @@ fun userFixture(
 - 하지만 이 방법은 실패한다.
   - user-domain-fixture 역시 user-domain 을 의존한다.
   - user-domain 의 test 소스셋에서 user-domain-fixture 을 의존하게 하면, 모듈간 의존 순환참조가 발생하여 에러가 발생한다.
-
-
 
 ---
 

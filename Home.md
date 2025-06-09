@@ -38,10 +38,16 @@
 - [테스트 데이터 삽입 ‐ (3) 게시판 데이터 삽입](https://github.com/ttasjwi/board-system/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85-%E2%80%90-(3)-%EA%B2%8C%EC%8B%9C%ED%8C%90-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85)
 - [테스트 데이터 삽입 ‐ (4) 게시글 카테고리 데이터 삽입](https://github.com/ttasjwi/board-system/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85-%E2%80%90-(4)-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85)
 - [테스트 데이터 삽입 ‐ (5) 게시글 데이터 삽입](https://github.com/ttasjwi/board-system/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85-%E2%80%90-(5)-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85)
-- 부하테스트
-- 데이터베이스 인덱스
-- 쿼리 개선
-- 레디스 캐싱 활용
+- 게시글 좋아요/싫어요 데이터 삽입
+- 게시글 좋아요수 데이터 삽입
+- 게시글 조회수 데이터 삽입
+- 게시글 댓글 데이터 삽입
+- 게시글 댓글수 데이터 삽입
+- 게시글 조회 성능 테스트
+- 댓글 조회 성능 테스트
+- 게시글 조회 성능 개선 (1) 인덱스 추가
+- 게시글 조회 성능 개선 (2) 커버링 인덱스를 사용하는 쿼리로 개선
+- 게시글 조회 성능 개선 (3) Redis 캐싱 활용
 
 ---
 

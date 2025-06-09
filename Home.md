@@ -32,7 +32,7 @@
 ---
 
 #### 성능 최적화
-- 테스트 데이터 삽입
+- [테스트 데이터 삽입](https://github.com/ttasjwi/board-system/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85)
 - 부하테스트
 - 데이터베이스 인덱스
 - 쿼리 개선

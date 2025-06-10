@@ -41,7 +41,7 @@
 - [테스트 데이터 삽입 ‐ (6) 게시글 좋아요 싫어요 데이터 삽입](https://github.com/ttasjwi/board-system/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85-%E2%80%90-(6)-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%8B%AB%EC%96%B4%EC%9A%94-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85)
 - [테스트 데이터 삽입 - (7) 게시글 댓글 데이터 삽입](https://github.com/ttasjwi/board-system/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85-%E2%80%90-(7)-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EB%8C%93%EA%B8%80-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85)
 - [테스트 데이터 삽입 - (8) 게시글 조회수 데이터 삽입]()
-- 게시글 조회 성능 테스트
+- [성능 테스트 ‐ (1) 성능테스트용 인프라 구성](https://github.com/ttasjwi/board-system/wiki/%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8-%E2%80%90-(1)-%EC%84%B1%EB%8A%A5%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%9A%A9-%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%84%B1)
 - 댓글 조회 성능 테스트
 - 게시글 조회 성능 개선 (1) 인덱스 추가
 - 게시글 조회 성능 개선 (2) 커버링 인덱스를 사용하는 쿼리로 개선

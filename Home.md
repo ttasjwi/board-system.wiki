@@ -39,11 +39,8 @@
 - [테스트 데이터 삽입 ‐ (4) 게시글 카테고리 데이터 삽입](https://github.com/ttasjwi/board-system/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85-%E2%80%90-(4)-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85)
 - [테스트 데이터 삽입 ‐ (5) 게시글 데이터 삽입](https://github.com/ttasjwi/board-system/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85-%E2%80%90-(5)-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85)
 - [테스트 데이터 삽입 ‐ (6) 게시글 좋아요 싫어요 데이터 삽입](https://github.com/ttasjwi/board-system/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85-%E2%80%90-(6)-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%8B%AB%EC%96%B4%EC%9A%94-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85)
-- 게시글 좋아요/싫어요 데이터 삽입
-- 게시글 좋아요수 데이터 삽입
-- 게시글 조회수 데이터 삽입
-- 게시글 댓글 데이터 삽입
-- 게시글 댓글수 데이터 삽입
+- [테스트 데이터 삽입 - (7) 게시글 댓글 데이터 삽입]()
+- [테스트 데이터 삽입 - (8) 게시글 조회수 데이터 삽입]()
 - 게시글 조회 성능 테스트
 - 댓글 조회 성능 테스트
 - 게시글 조회 성능 개선 (1) 인덱스 추가

@@ -5,16 +5,33 @@
 
 ---
 
-## RDS 접근 설정
-- 일단 현재 rds 는 board-system-subnet-group에 위치해있다.
+## 회원 데이터 삽입
+```mysql
+use board_db_production;
 
-![image](https://github.com/user-attachments/assets/ef0a82df-ddb3-49b2-95d6-1c88f9ee827d)
+create table if not exists users(
+    user_id       BIGINT       NOT NULL,
+    email         VARCHAR(255) NOT NULL,
+    password      VARCHAR(68)  NOT NULL,
+    username      VARCHAR(15)  NOT NULL,
+    nickname      VARCHAR(15)  NOT NULL,
+    role          VARCHAR(10)  NOT NULL,
+    registered_at DATETIME     NOT NULL
+);
 
+ALTER TABLE users
+    ADD PRIMARY KEY (user_id),
+    ADD CONSTRAINT unique_email UNIQUE (email),
+    ADD CONSTRAINT unique_username UNIQUE (username),
+    ADD CONSTRAINT unique_nickname UNIQUE (nickname);
 
-- 이들 서브넷 그룹의 라우팅 테이블에서 라우팅 규칙을 수정할 필요가 있다.
-  - 인터넷 게이트에 임시 연결
-- rds로 들어오는 인바운드 규칙은 이미 현재 ip 기준 접근 허용을 해놨다.
+LOAD DATA LOCAL INFILE 'C:\\Users\\ttasjwi\\data\\users.csv'
+    INTO TABLE users
+    FIELDS TERMINATED BY ','
+    LINES TERMINATED BY '\n'
+    (user_id, email, password, username, nickname, role, registered_at);
 
----
+SELECT COUNT(*) FROM users;
+SELECT * FROM users WHERE nickname='user00012345';
+```
 
-## RDS 접근

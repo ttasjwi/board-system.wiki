@@ -31,8 +31,9 @@
 - [라우팅 테이블](https://github.com/ttasjwi/board-system/wiki/%EB%9D%BC%EC%9A%B0%ED%8C%85-%ED%85%8C%EC%9D%B4%EB%B8%94)
 - [RDS](https://github.com/ttasjwi/board-system/wiki/RDS)
 - [RDS에 데이터 삽입](https://github.com/ttasjwi/board-system/wiki/RDS%EC%97%90-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85)
-- ElastiCache
-- EC2
+- [ElastiCache](https://github.com/ttasjwi/board-system/wiki/ElastiCache)
+- [EC2]
+- [ElastiCache 에 데이터 삽입]
 - GitHub Actions 배포
 - [애플리케이션 외부 아키텍처(with. AWS)](https://github.com/ttasjwi/board-system/wiki/%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EC%99%B8%EB%B6%80-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98(with.-AWS))
 - [GitHub Actions를 활용한 지속적 통합, 지속적 배포(with. Docker)](https://github.com/ttasjwi/board-system/wiki/GitHub-Actions%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%A7%80%EC%86%8D%EC%A0%81-%ED%86%B5%ED%95%A9,-%EC%A7%80%EC%86%8D%EC%A0%81-%EB%B0%B0%ED%8F%AC(with.-Docker))

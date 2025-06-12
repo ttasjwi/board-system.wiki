@@ -24,7 +24,21 @@
 
 ---
 
-#### 성능 테스트 / 최적화
+#### DevOps
+- [VPC 구성](https://github.com/ttasjwi/board-system/wiki/VPC-%EA%B5%AC%EC%84%B1)
+- [서브넷](https://github.com/ttasjwi/board-system/wiki/%EC%84%9C%EB%B8%8C%EB%84%B7)
+- [인터넷 게이트웨이](https://github.com/ttasjwi/board-system/wiki/%EC%9D%B8%ED%84%B0%EB%84%B7-%EA%B2%8C%EC%9D%B4%ED%8A%B8%EC%9B%A8%EC%9D%B4)
+- [라우팅 테이블](https://github.com/ttasjwi/board-system/wiki/%EB%9D%BC%EC%9A%B0%ED%8C%85-%ED%85%8C%EC%9D%B4%EB%B8%94)
+- [RDS](https://github.com/ttasjwi/board-system/wiki/RDS)
+- [RDS에 데이터 삽입](https://github.com/ttasjwi/board-system/wiki/RDS%EC%97%90-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85)
+- ElastiCache
+- EC2
+- GitHub Actions 배포
+- [애플리케이션 외부 아키텍처(with. AWS)](https://github.com/ttasjwi/board-system/wiki/%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EC%99%B8%EB%B6%80-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98(with.-AWS))
+- [GitHub Actions를 활용한 지속적 통합, 지속적 배포(with. Docker)](https://github.com/ttasjwi/board-system/wiki/GitHub-Actions%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%A7%80%EC%86%8D%EC%A0%81-%ED%86%B5%ED%95%A9,-%EC%A7%80%EC%86%8D%EC%A0%81-%EB%B0%B0%ED%8F%AC(with.-Docker))
+
+
+#### 성능 테스트 데이터 준비
 - [테스트 데이터 삽입 ‐ (1) 필요성, 로컬 데이터베이스 초기화
 ](https://github.com/ttasjwi/board-system/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85-%E2%80%90-(1)-%ED%95%84%EC%9A%94%EC%84%B1,-%EB%A1%9C%EC%BB%AC-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%B4%88%EA%B8%B0%ED%99%94)
 - [테스트 데이터 삽입 ‐ (2) 회원 데이터 삽입](https://github.com/ttasjwi/board-system/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85-%E2%80%90-(2)-%ED%9A%8C%EC%9B%90-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85)
@@ -49,18 +63,6 @@
 ---
 
 
-#### DevOps
-- [VPC 구성](https://github.com/ttasjwi/board-system/wiki/VPC-%EA%B5%AC%EC%84%B1)
-- [서브넷](https://github.com/ttasjwi/board-system/wiki/%EC%84%9C%EB%B8%8C%EB%84%B7)
-- [인터넷 게이트웨이](https://github.com/ttasjwi/board-system/wiki/%EC%9D%B8%ED%84%B0%EB%84%B7-%EA%B2%8C%EC%9D%B4%ED%8A%B8%EC%9B%A8%EC%9D%B4)
-- [라우팅 테이블](https://github.com/ttasjwi/board-system/wiki/%EB%9D%BC%EC%9A%B0%ED%8C%85-%ED%85%8C%EC%9D%B4%EB%B8%94)
-- [RDS](https://github.com/ttasjwi/board-system/wiki/RDS)
-- [RDS에 데이터 삽입](https://github.com/ttasjwi/board-system/wiki/RDS%EC%97%90-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85)
-- ElastiCache
-- EC2
-- GitHub Actions 배포
-- [애플리케이션 외부 아키텍처(with. AWS)](https://github.com/ttasjwi/board-system/wiki/%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EC%99%B8%EB%B6%80-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98(with.-AWS))
-- [GitHub Actions를 활용한 지속적 통합, 지속적 배포(with. Docker)](https://github.com/ttasjwi/board-system/wiki/GitHub-Actions%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%A7%80%EC%86%8D%EC%A0%81-%ED%86%B5%ED%95%A9,-%EC%A7%80%EC%86%8D%EC%A0%81-%EB%B0%B0%ED%8F%AC(with.-Docker))
 
 ----
 

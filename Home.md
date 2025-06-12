@@ -23,7 +23,6 @@
 - [게시글 조회 기능 설계](https://github.com/ttasjwi/board-system/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A1%B0%ED%9A%8C-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84)
 
 ---
-#### 데이터 준비
 
 #### 데이터 준비
 - [테스트 데이터 삽입 ‐ (1) 필요성, 로컬 데이터베이스 초기화
@@ -35,6 +34,8 @@
 - [테스트 데이터 삽입 ‐ (6) 게시글 좋아요 싫어요 데이터 삽입](https://github.com/ttasjwi/board-system/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85-%E2%80%90-(6)-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%8B%AB%EC%96%B4%EC%9A%94-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85)
 - [테스트 데이터 삽입 - (7) 게시글 댓글 데이터 삽입](https://github.com/ttasjwi/board-system/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85-%E2%80%90-(7)-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EB%8C%93%EA%B8%80-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85)
 - [테스트 데이터 삽입 - (8) 게시글 조회수 데이터 삽입](https://github.com/ttasjwi/board-system/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85-%E2%80%90-(8)-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A1%B0%ED%9A%8C%EC%88%98-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85)
+
+---
 
 #### DevOps
 - [VPC 구성](https://github.com/ttasjwi/board-system/wiki/VPC-%EA%B5%AC%EC%84%B1)

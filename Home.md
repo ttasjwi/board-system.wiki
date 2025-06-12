@@ -25,7 +25,7 @@
 ---
 
 #### 데이터 준비
-- [테스트 데이터 삽입 ‐ (1) 필요성, 로컬 데이터베이스 초기화](https://github.com/ttasjwi/board-system/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85-%E2%80%90-(1)-%ED%95%84%EC%9A%94%EC%84%B1,-%EB%A1%9C%EC%BB%AC-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%B4%88%EA%B8%B0%ED%99%94)
+- [테스트 데이터 준비 ‐ (1) 필요성, 로컬 데이터베이스 초기화](https://github.com/ttasjwi/board-system/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A4%80%EB%B9%84-%E2%80%90-(1)-%ED%95%84%EC%9A%94%EC%84%B1,-%EB%A1%9C%EC%BB%AC-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%B4%88%EA%B8%B0%ED%99%94)
 - [테스트 데이터 삽입 ‐ (2) 회원 데이터 삽입](https://github.com/ttasjwi/board-system/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85-%E2%80%90-(2)-%ED%9A%8C%EC%9B%90-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85)
 - [테스트 데이터 삽입 ‐ (3) 게시판 데이터 삽입](https://github.com/ttasjwi/board-system/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85-%E2%80%90-(3)-%EA%B2%8C%EC%8B%9C%ED%8C%90-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85)
 - [테스트 데이터 삽입 ‐ (4) 게시글 카테고리 데이터 삽입](https://github.com/ttasjwi/board-system/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85-%E2%80%90-(4)-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85)

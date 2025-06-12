@@ -52,7 +52,7 @@
 #### DevOps
 - [VPC 구성](https://github.com/ttasjwi/board-system/wiki/VPC-%EA%B5%AC%EC%84%B1)
 - [서브넷](https://github.com/ttasjwi/board-system/wiki/%EC%84%9C%EB%B8%8C%EB%84%B7)
-- 인터넷 게이트웨이
+- [인터넷 게이트웨이](https://github.com/ttasjwi/board-system/wiki/%EC%9D%B8%ED%84%B0%EB%84%B7-%EA%B2%8C%EC%9D%B4%ED%8A%B8%EC%9B%A8%EC%9D%B4)
 - 라우팅 테이블
 - RDS
 - ElastiCache

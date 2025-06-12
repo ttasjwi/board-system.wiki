@@ -95,3 +95,25 @@
 - 삭제 방지 활성화 (x)
 
 ---
+
+## RDS 접속
+![image](https://github.com/user-attachments/assets/1eb7225c-b844-4042-bf0b-40560db15f5b)
+
+![image](https://github.com/user-attachments/assets/683f2998-1622-4116-831a-44571219c539)
+
+- host : 엔드포인트
+- user: admin (아까 지정한거)
+- password: 아까 지정한거
+- database: board_db_production
+
+![image](https://github.com/user-attachments/assets/dd844045-7ddd-4456-940b-6783f1e61de3)
+
+- advanced -> `allowLoadLocalInfile`
+
+
+![image](https://github.com/user-attachments/assets/0edd56dd-4628-4c1d-9d3b-185658de2ad1)
+
+- Test Connection 버튼을 눌러서 접속에 성공하는 지 확인하면 됨.
+
+---
+

@@ -50,7 +50,7 @@
 
 
 #### DevOps
-- VPC 구성
+- [VPC 구성](https://github.com/ttasjwi/board-system/wiki/VPC-%EA%B5%AC%EC%84%B1)
 - 서브넷
 - 인터넷 게이트웨이
 - 라우팅 테이블

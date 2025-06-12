@@ -61,4 +61,37 @@
 
 - 표준생성, MySQL(MySQL Community)
 
+![image](https://github.com/user-attachments/assets/71bca096-b0f9-4400-9056-d68dd1448c5c)
+
+- 템플릿: 프리티어
+- 배포옵션: 단일 AZ DB 인스턴스 배포(인스턴스 1개)
+
+![image](https://github.com/user-attachments/assets/bf40ef9e-09cf-4624-8f16-92a316a1fb63)
+
+- 식별자: board-system-rds
+- 자격증명
+  - username: admin
+  - password: 적절히 암호생성사이트를 통해 생성한 값
+
+![image](https://github.com/user-attachments/assets/98699069-7c7a-43ba-ae1a-1692b2f96139)
+
+- 인스턴스 설정은 기본값을 가져간다.
+
+![image](https://github.com/user-attachments/assets/67ce4cba-c76f-4d78-8d41-54bdc62aad27)
+
+- 만들어둔 서브넷그룹, 보안그룹 연결
+- 편의를 위해 퍼블릭 액세스 yes
+
+![image](https://github.com/user-attachments/assets/b71ced60-7bcc-44be-8866-7676d46fb6ce)
+
+- 데이터베이스 인증, 모니터링: 기본값
+
+![image](https://github.com/user-attachments/assets/e9fd192c-3958-4f37-bf36-89abe3d1ba1e)
+
+
+- 초기 데이터베이스 이름: board_db_production
+- 파라미터그룹 연결
+- 백업 비활성화
+- 삭제 방지 활성화 (x)
+
 ---

@@ -46,10 +46,10 @@
 - [ElastiCache](https://github.com/ttasjwi/board-system/wiki/ElastiCache)
 - [EC2]
 - [ElastiCache 에 데이터 삽입]
+- [부하테스트용 EC2](https://github.com/ttasjwi/board-system/wiki/%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%9A%A9-EC2)
 - GitHub Actions 배포
 - [애플리케이션 외부 아키텍처(with. AWS)](https://github.com/ttasjwi/board-system/wiki/%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EC%99%B8%EB%B6%80-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98(with.-AWS))
 - [GitHub Actions를 활용한 지속적 통합, 지속적 배포(with. Docker)](https://github.com/ttasjwi/board-system/wiki/GitHub-Actions%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%A7%80%EC%86%8D%EC%A0%81-%ED%86%B5%ED%95%A9,-%EC%A7%80%EC%86%8D%EC%A0%81-%EB%B0%B0%ED%8F%AC(with.-Docker))
-- [부하테스트용 EC2](https://github.com/ttasjwi/board-system/wiki/%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%9A%A9-EC2)
 - [성능 테스트 ‐ (2) 부하테스트 툴 준비(k6)](https://github.com/ttasjwi/board-system/wiki/%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8-%E2%80%90-(2)-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%88%B4-%EC%A4%80%EB%B9%84(k6))
 - [성능 테스트 - (3) 회원 게시글 목록 조회]()
 - [성능 테스트 - (4) 회원 게시글 목록 조회 성능 개선 - 인덱스 추가]()

@@ -51,7 +51,7 @@
 
 #### DevOps
 - [VPC 구성](https://github.com/ttasjwi/board-system/wiki/VPC-%EA%B5%AC%EC%84%B1)
-- 서브넷
+- [서브넷](https://github.com/ttasjwi/board-system/wiki/%EC%84%9C%EB%B8%8C%EB%84%B7)
 - 인터넷 게이트웨이
 - 라우팅 테이블
 - RDS

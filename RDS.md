@@ -57,6 +57,8 @@
 ---
 
 ## RDS 생성
+![image](https://github.com/user-attachments/assets/96f75366-c68a-4634-bf1d-93fe74ed18d9)
 
+- 표준생성, MySQL(MySQL Community)
 
 ---

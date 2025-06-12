@@ -96,6 +96,18 @@
 
 ---
 
+## RDS 접근 설정
+- 일단 현재 rds 는 board-system-subnet-group에 위치해있다.
+- 데이터를 삽입하기 위해서 일단 RDS 접근 설정을 잠깐 열어둘 필요가 있다.
+
+![image](https://github.com/user-attachments/assets/ef0a82df-ddb3-49b2-95d6-1c88f9ee827d)
+
+- 이들 서브넷 그룹의 라우팅 테이블에서 라우팅 규칙을 수정할 필요가 있다.
+  - 인터넷 게이트에 임시 연결
+- rds로 들어오는 인바운드 규칙은 이미 현재 ip 기준 접근 허용을 해놨다.
+
+---
+
 ## RDS 접속
 ![image](https://github.com/user-attachments/assets/1eb7225c-b844-4042-bf0b-40560db15f5b)
 

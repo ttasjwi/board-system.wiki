@@ -65,3 +65,6 @@
 
 - 그 외 값은 별도로 설정 x
 
+![image](https://github.com/user-attachments/assets/c00f5d98-bc2f-42be-9629-e157f5f71c01)
+
+- 정상적으로 잘 생성된 것을 볼 수 있다.

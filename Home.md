@@ -46,7 +46,7 @@
 - [ElastiCache](https://github.com/ttasjwi/board-system/wiki/ElastiCache)
 - [EC2](https://github.com/ttasjwi/board-system/wiki/EC2)
 - [무중단 배포 ‐ (1) EC2 설정 (with.Docker, Nginx)](https://github.com/ttasjwi/board-system/wiki/%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%B0%B0%ED%8F%AC-%E2%80%90-(1)-EC2-%EC%84%A4%EC%A0%95-(with.Docker,-Nginx))
-- [ElastiCache 에 데이터 삽입]
+- [무중단 배포 ‐ (2) ElastiCache 에 데이터 삽입](https://github.com/ttasjwi/board-system/wiki/%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%B0%B0%ED%8F%AC-%E2%80%90-(2)-ElastiCache-%EC%97%90-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85)
 - [부하테스트용 EC2](https://github.com/ttasjwi/board-system/wiki/%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%9A%A9-EC2)
 - GitHub Actions 배포
 - [애플리케이션 외부 아키텍처(with. AWS)](https://github.com/ttasjwi/board-system/wiki/%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EC%99%B8%EB%B6%80-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98(with.-AWS))

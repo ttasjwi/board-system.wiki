@@ -58,6 +58,15 @@ ssh board-system
 ---
 
 ## EC2 설정
+- 시간대 변경
+  ```shell
+  date # 시간대 확인
+  timedatectl list-timezones | grep Seoul # timedatectl 의 timezone 에 Asia/Seoul 이 있는 지 확인
+  sudo timedatectl set-timezone Asia/Seoul # 시간대 변경
+  date # 한국 시간대가 잘 뜨는 지 확인
+  ```
+
+
 - 도커 설치
 - 도커 컴포즈 설치
 - Nginx 컨테이너 구성

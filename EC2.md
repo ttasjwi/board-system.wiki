@@ -143,8 +143,17 @@ ssh board-system
         - X-Real-IP : 클라이언트의 실제 IP 주소
         - X-Forwarded-For : 클라이언트 ip 주소 및 경유한 프록시 ip 주소들…
         - Host: 대상 서버 url
+  ```shell
+  vim service-env.inc
+  ```
+  ```config
+  set $service_url green;
+  ```
+  - 여기까지 하면 80번 포트로 들어온 요청은 향후 외부에서 설정값을 바꿀 때마다 blue, green 으로 대상서버를 바꿔가면서 요청을 포워딩시킬 수 있게 된다.
 
-- 도커 컴포즈 설치
+
+
+
 - Nginx 컨테이너 구성
 - 도커 컴포즈 파일 구성
 

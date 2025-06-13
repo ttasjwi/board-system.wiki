@@ -338,3 +338,16 @@ jobs:
 ```
 
 ---
+
+## 결과
+- PR에서 커밋이 올라올 때마다 빌드테스트 실행
+- Master 브랜치로 새 커밋이 push 될 때마다 배포 스크립트 실행
+
+![image](https://github.com/user-attachments/assets/fcd8e148-be6b-4fe6-8fec-55337dfc5e82)
+
+- 배포 성공됐을 경우의 GitHub Actions 상태
+
+
+![image](https://github.com/user-attachments/assets/1261dd2c-20e5-4013-8287-e6561449d37f)
+
+- 배포된 EC2에 HealthCheck 요청 시

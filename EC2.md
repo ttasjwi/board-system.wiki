@@ -86,6 +86,25 @@ ssh board-system
   docker compose version # Docker Compose 버전 확인
   ```
 
+- Nginx 컨테이너 구성, 접속
+  ```shell
+  docker pull nginx
+
+  # nginx 이름의 컨테이너를 실행해라 / 백그라운드에서 / 외부 80번 포트 - 내부 80 포트 / nginx 이미지로
+  docker run --name nginx -d -p 80:80 nginx
+
+  # bash 쉘로 nginx 컨테이너 접속
+  docker exec -it nginx bash
+  ```
+- Nginx 설정파일 수정
+  ```shell
+  # vim 설치
+  apt update
+  apt upgrade -y
+  apt install vim -y
+  ```
+
+
 - 도커 컴포즈 설치
 - Nginx 컨테이너 구성
 - 도커 컴포즈 파일 구성

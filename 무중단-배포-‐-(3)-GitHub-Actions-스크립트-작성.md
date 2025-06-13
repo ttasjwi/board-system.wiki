@@ -174,6 +174,25 @@ jobs:
       - name: 도커 이미지 푸시
         run: docker push ${{ secrets.DOCKERHUB_USERNAME }}/board-be:latest
 
+      - name: GitHub Actions 실행자 IP 얻어오기
+        id: GITHUB_ACTIONS_IP
+        uses: haythem/public-ip@v1.3
+
+      - name: AWS CLI 설정
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: ${{ secrets.AWS_REGION }}
+
+      - name: GitHub Actions 에게 SSH, 80번 포트 접근 권한 부여
+        run: |
+          aws ec2 authorize-security-group-ingress \
+            --group-id ${{ secrets.EC2_SECURITY_GROUP_ID }} \
+            --ip-permissions \
+              'IpProtocol=tcp,FromPort=${{ secrets.EC2_SSH_PORT }},ToPort=${{ secrets.EC2_SSH_PORT }},IpRanges=[{CidrIp=${{ steps.GITHUB_ACTIONS_IP.outputs.ipv4 }}/32}]' \
+              'IpProtocol=tcp,FromPort=80,ToPort=80,IpRanges=[{CidrIp=${{ steps.GITHUB_ACTIONS_IP.outputs.ipv4 }}/32}]'
+
       - name: 배포 대상 포트/PROFILE 확인
         run: |
           response=$(curl -s -w "%{http_code}" "http://${{ secrets.LIVE_SERVER_IP }}/api/v1/deploy/health-check")
@@ -207,23 +226,11 @@ jobs:
             exit 1
           fi
 
-      - name: GitHub Actions 실행자 IP 얻어오기
-        id: GITHUB_ACTIONS_IP
-        uses: haythem/public-ip@v1.3
-
-      - name: AWS CLI 설정
-        uses: aws-actions/configure-aws-credentials@v4
-        with:
-          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
-          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
-          aws-region: ${{ secrets.AWS_REGION }}
-
-      - name: GitHub Actions - SSH 및 컨테이너 실제 포트 접근 권한 부여
+      - name: GitHub Actions - EC2 의 기존 컨테인어 포트 접근 권한 부여
         run: |
           aws ec2 authorize-security-group-ingress \
             --group-id ${{ secrets.EC2_SECURITY_GROUP_ID }} \
             --ip-permissions \
-              'IpProtocol=tcp,FromPort=${{ secrets.EC2_SSH_PORT }},ToPort=${{ secrets.EC2_SSH_PORT }},IpRanges=[{CidrIp=${{ steps.GITHUB_ACTIONS_IP.outputs.ipv4 }}/32}]' \
               'IpProtocol=tcp,FromPort=${{ env.STOPPED_PORT }},ToPort=${{ env.STOPPED_PORT }},IpRanges=[{CidrIp=${{ steps.GITHUB_ACTIONS_IP.outputs.ipv4 }}/32}]'
 
       - name: SSH Key 설정
@@ -250,11 +257,11 @@ jobs:
             mkdir -p ~/keys
           
             # RSA 키 파일 복사
-            echo "${{RSA_ACCESS_TOKEN_PUBLIC_KEY_PEM}}" > ./keys/access-token_public-key.pem
-            echo "${{RSA_ACCESS_TOKEN_PRIVATE_KEY_PEM}}" > ./keys/access-token_private-key.pem
-            echo "${{RSA_REFRESH_TOKEN_PUBLIC_KEY_PEM}}" > ./keys/refresh-token_public-key.pem
-            echo "${{RSA_REFRESH_TOKEN_PRIVATE_KEY_PEM}}" > ./keys/refresh-token_private-key.pem
-            
+            echo "${{secrets.RSA_ACCESS_TOKEN_PUBLIC_KEY_PEM}}" > ./keys/access-token_public-key.pem
+            echo "${{secrets.RSA_ACCESS_TOKEN_PRIVATE_KEY_PEM}}" > ./keys/access-token_private-key.pem
+            echo "${{secrets.RSA_REFRESH_TOKEN_PUBLIC_KEY_PEM}}" > ./keys/refresh-token_public-key.pem
+            echo "${{secrets.RSA_REFRESH_TOKEN_PRIVATE_KEY_PEM}}" > ./keys/refresh-token_private-key.pem
+          
             # 설정값을 환경변수 파일(.env)에 주입
             echo "DATABASE_URL=${{ secrets.DATABASE_URL }}" > .env
             echo "DATABASE_USERNAME=${{ secrets.DATABASE_USERNAME }}" >> .env
@@ -304,8 +311,12 @@ jobs:
         run: |
           ssh board-ec2 << 'EOF'
             set -e
-            docker stop ${{ env.CURRENT_UPSTREAM }}
-            docker rm ${{ env.CURRENT_UPSTREAM }}
+            if docker ps -a --format '{{.Names}}' | grep -q "^${{ env.CURRENT_UPSTREAM }}$"; then
+              docker stop ${{ env.CURRENT_UPSTREAM }}
+              docker rm ${{ env.CURRENT_UPSTREAM }}
+            else
+              echo "Container ${{ env.CURRENT_UPSTREAM }} does not exist, skipping removal."
+            fi
           EOF
 
       - name: 불필요한 오래된 이미지 제거
@@ -322,7 +333,8 @@ jobs:
           --group-id ${{ secrets.EC2_SECURITY_GROUP_ID }} \
           --ip-permissions \
             'IpProtocol=tcp,FromPort=${{ secrets.EC2_SSH_PORT }},ToPort=${{ secrets.EC2_SSH_PORT }},IpRanges=[{CidrIp=${{ steps.GITHUB_ACTIONS_IP.outputs.ipv4 }}/32}]' \
-            'IpProtocol=tcp,FromPort=${{env.STOPPED_PORT}},ToPort=${{env.STOPPED_PORT}},IpRanges=[{CidrIp=${{ steps.GITHUB_ACTIONS_IP.outputs.ipv4 }}/32}]'
+            'IpProtocol=tcp,FromPort=${{env.STOPPED_PORT}},ToPort=${{env.STOPPED_PORT}},IpRanges=[{CidrIp=${{ steps.GITHUB_ACTIONS_IP.outputs.ipv4 }}/32}]' \
+            'IpProtocol=tcp,FromPort=80,ToPort=80,IpRanges=[{CidrIp=${{ steps.GITHUB_ACTIONS_IP.outputs.ipv4 }}/32}]'
 ```
 
 ---

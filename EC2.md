@@ -16,6 +16,38 @@
 
 ---
 
+## EC2 생성
+![image](https://github.com/user-attachments/assets/a9dc7649-2737-4f80-b352-93fe782b6adc)
+
+- 이름: board-system-server
+- 이미지: ubuntu
+- 인스턴스 유형: t3a.small
+
+![image](https://github.com/user-attachments/assets/da10ffac-df90-47e4-a5ca-2c1643211a7f)
+
+- 키페어: board-system (pem 파일은 잘 만들어서 보관)
+- vpc: board-system-vpc
+- 서브넷: board-system-public-subnet-a
+- 퍼블릭 IP 자동할당: 활성화
+- 보안그룹: board-system-ec2-security-group
+
+![image](https://github.com/user-attachments/assets/eb2b727f-5625-4242-9b29-6f07cc55ab63)
+
+그 외 설정은 별도로 건들지 않음.
+
+
+
+## K6 보안그룹 설정
+![image](https://github.com/user-attachments/assets/6ce1fdae-2161-4b5e-8cb0-99d87a633ab7)
+
+- 부하테스트를 실행할 k6 보안그룹이다.
+- 인바운드 규칙
+  - SSH
+  - 5665 포트 : k6 대시보드-
+
+
+
+
 ## K6 보안그룹 설정
 ![image](https://github.com/user-attachments/assets/6ce1fdae-2161-4b5e-8cb0-99d87a633ab7)
 

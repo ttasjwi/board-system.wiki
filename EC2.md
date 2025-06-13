@@ -96,14 +96,53 @@ ssh board-system
   # bash 쉘로 nginx 컨테이너 접속
   docker exec -it nginx bash
   ```
-- Nginx 설정파일 수정
+- Nginx 설정파일 접근
   ```shell
   # vim 설치
   apt update
   apt upgrade -y
   apt install vim -y
-  ```
 
+  cd etc/nginx/conf.d
+  vim default.conf
+  ```
+- Nginx 설정파일 수정
+  ```config
+  # 로드밸런싱 그룹 - blue 그룹 (세미콜론 써야함 주의)
+  upstream blue {
+  	server (e2-private-ip):8081;
+  }
+
+  # 로드밸런싱 그룹 - green 그룹
+  upstream green {
+	server (e2-private-ip):8082;
+  }
+
+  server {
+
+  	include /etc/nginx/conf.d/service-env.inc;
+
+	location / {
+		proxy_pass http://$service_url;
+		proxy_set_header X-Real-IP $remote_addr;
+		proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+		proxy_set_header Host $http_host;
+	}
+  }
+  ```
+  - upstream 설정 부분
+    - 로드밸런싱 그룹을 설정하는 부분이다.
+    - 우리는 blue, greene 그룹을 설정했고 각 그룹에 한대의 서버들만 뒀다.
+    - nginx 서버 입장에서는 blue, green 서버의 주소를 모르므로 이를 ec2의 private ip 기준으로 하여 잡아줬다.
+  - server 설정
+    - include : 외부 설정파일을 설정에 포함
+      - 여기에 `$service_url` 변수값 설정을 두고 향후 동적으로 blue, green 값을 변경해가면서 블루그린 배포를 가능하게 할 예정
+    - `location /` : / (루트) 로 들어온 요청을 어떻게 처리할 지 설정하는 부분
+      - proxy_pass 설정 : 요청을 대상 서버로 포워딩 시킨다.
+      - proxy_set_header : 대상 서버에 보낼 때 헤더 추가 설정
+        - X-Real-IP : 클라이언트의 실제 IP 주소
+        - X-Forwarded-For : 클라이언트 ip 주소 및 경유한 프록시 ip 주소들…
+        - Host: 대상 서버 url
 
 - 도커 컴포즈 설치
 - Nginx 컨테이너 구성

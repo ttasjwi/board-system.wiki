@@ -35,6 +35,48 @@
 
 그 외 설정은 별도로 건들지 않음.
 
+---
+
+## EC2 접속
+```config
+# board-system
+Host board-system
+  HostName 13.209.85.239
+  User ubuntu
+  IdentityFile ~/.ssh/board-system.pem
+```
+- config 파일을 별도로 만들고 `~/.ssh` 폴더에 두기
+  - `Host board-system` : board-system 이름을 식별명으로 지정
+  - `HostName`: 주소
+  - `User`: 사용자인데 ubuntu 로 해야함
+  - `IdentifyFile`: pem 파일 경로
+
+```shell
+ssh board-system
+```
+
+---
+
+## EC2 설정
+- 도커 설치
+- 도커 컴포즈 설치
+- Nginx 컨테이너 구성
+- 도커 컴포즈 파일 구성
+
+---
+
+## 그 외?
+- Code Deploy?
+
+---
+
+
+
+
+
+
+
+
 
 
 ## K6 보안그룹 설정

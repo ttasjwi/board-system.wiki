@@ -44,7 +44,7 @@
 - [RDS](https://github.com/ttasjwi/board-system/wiki/RDS)
 - [RDS에 데이터 삽입](https://github.com/ttasjwi/board-system/wiki/RDS%EC%97%90-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85)
 - [ElastiCache](https://github.com/ttasjwi/board-system/wiki/ElastiCache)
-- [EC2]
+- [EC2](https://github.com/ttasjwi/board-system/wiki/EC2)
 - [ElastiCache 에 데이터 삽입]
 - [부하테스트용 EC2](https://github.com/ttasjwi/board-system/wiki/%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%9A%A9-EC2)
 - GitHub Actions 배포

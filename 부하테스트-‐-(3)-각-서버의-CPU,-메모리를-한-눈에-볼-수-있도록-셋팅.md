@@ -93,4 +93,4 @@
 
 ## 대시보드 완성
 
-![Uploading image.png…]()
+![image](https://github.com/user-attachments/assets/c95e48b0-b03c-4b33-9bbf-6d976061d6ce)

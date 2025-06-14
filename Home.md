@@ -52,8 +52,8 @@
 - [부하테스트 ‐ (1) 부하테스트 도구 선정(k6), 부하테스트용 EC2 준비](https://github.com/ttasjwi/board-system/wiki/%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8-%E2%80%90-(1)-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8F%84%EA%B5%AC-%EC%84%A0%EC%A0%95(k6),-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%9A%A9-EC2-%EC%A4%80%EB%B9%84)
 - [부하테스트 ‐ (2) 모니터링 셋팅](https://github.com/ttasjwi/board-system/wiki/%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8-%E2%80%90-(2)-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EC%85%8B%ED%8C%85)
 - [부하테스트 ‐ (3) 각 서버의 CPU, 메모리를 한 눈에 볼 수 있도록 셋팅](https://github.com/ttasjwi/board-system/wiki/%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8-%E2%80%90-(3)-%EA%B0%81-%EC%84%9C%EB%B2%84%EC%9D%98-CPU,-%EB%A9%94%EB%AA%A8%EB%A6%AC%EB%A5%BC-%ED%95%9C-%EB%88%88%EC%97%90-%EB%B3%BC-%EC%88%98-%EC%9E%88%EB%8F%84%EB%A1%9D-%EC%85%8B%ED%8C%85)
+- [부하테스트 ‐ (4) 부하테스트 실행(k6)](https://github.com/ttasjwi/board-system/wiki/%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8-%E2%80%90-(4)-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%8B%A4%ED%96%89(k6))
 - GitHub Actions 배포
-- [애플리케이션 외부 아키텍처(with. AWS)](https://github.com/ttasjwi/board-system/wiki/%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EC%99%B8%EB%B6%80-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98(with.-AWS))
 - [GitHub Actions를 활용한 지속적 통합, 지속적 배포(with. Docker)](https://github.com/ttasjwi/board-system/wiki/GitHub-Actions%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%A7%80%EC%86%8D%EC%A0%81-%ED%86%B5%ED%95%A9,-%EC%A7%80%EC%86%8D%EC%A0%81-%EB%B0%B0%ED%8F%AC(with.-Docker))
 - [성능 테스트 ‐ (2) 부하테스트 툴 준비(k6)](https://github.com/ttasjwi/board-system/wiki/%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8-%E2%80%90-(2)-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%88%B4-%EC%A4%80%EB%B9%84(k6))
 - [성능 테스트 - (3) 회원 게시글 목록 조회]()

@@ -39,7 +39,7 @@
 #### DevOps
 - [AWS 인프라 구축 ‐ (1) VPC](https://github.com/ttasjwi/board-system/wiki/AWS-%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%B6%95-%E2%80%90-(1)-VPC)
 - [AWS 인프라 구축 - (2) 서브넷](https://github.com/ttasjwi/board-system/wiki/AWS-%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%B6%95-%E2%80%90-(2)-%EC%84%9C%EB%B8%8C%EB%84%B7)
-- [인터넷 게이트웨이](https://github.com/ttasjwi/board-system/wiki/%EC%9D%B8%ED%84%B0%EB%84%B7-%EA%B2%8C%EC%9D%B4%ED%8A%B8%EC%9B%A8%EC%9D%B4)
+- [AWS 인프라 구축 - (3) 인터넷 게이트웨이](https://github.com/ttasjwi/board-system/wiki/AWS-%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%B6%95-%E2%80%90-(3)-%EC%9D%B8%ED%84%B0%EB%84%B7-%EA%B2%8C%EC%9D%B4%ED%8A%B8%EC%9B%A8%EC%9D%B4)
 - [라우팅 테이블](https://github.com/ttasjwi/board-system/wiki/%EB%9D%BC%EC%9A%B0%ED%8C%85-%ED%85%8C%EC%9D%B4%EB%B8%94)
 - [RDS](https://github.com/ttasjwi/board-system/wiki/RDS)
 - [RDS에 데이터 삽입](https://github.com/ttasjwi/board-system/wiki/RDS%EC%97%90-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85)

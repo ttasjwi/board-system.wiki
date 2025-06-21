@@ -208,6 +208,10 @@ class AppDateTime private constructor(zonedDateTime: ZonedDateTime) : Comparable
     }
 }
 ```
-- AppDateTime 클래스를 새로 만들어서, 내부적으로 ZonedDateTime 으로 저장한다.
-- 타입 변환 과정에서 AppDateTime 의 메서드를 통해 하나의 시간으로 통일시킨다.
-- 필요한 경우 타입 변환 메서드를 통해 간단하게 타입을 변환한다.
+- AppDateTime 클래스를 새로 만들어서, 내부적으로 ZonedDateTime 으로 저장해서 관리한다.
+- 시간대 정보 등에 대한 중복 로직은 AppDateTime 한 곳에서 관리하게 한다.
+- 타입 변환도 AppDateTime이 모두 담당한다.
+  - LocalDateTime > AppDateTime > ZonedDateTime, Instant
+  - ZonedDateTime > AppDateTime > LocalDateTime, Instant
+  - Instant > AppDateTime > LocalDateTime, ZonedDateTime
+

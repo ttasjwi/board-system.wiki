@@ -7,6 +7,7 @@
 
 #### 데이터베이스 모델링
 - [snowflake 기반 Id 생성](https://github.com/ttasjwi/board-system/wiki/snowflake-%EA%B8%B0%EB%B0%98-Id-%EC%83%9D%EC%84%B1)
+- 외래키를 사용하지 않는 이유
 
 ---
 

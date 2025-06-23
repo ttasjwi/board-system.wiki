@@ -34,20 +34,22 @@ fun userFixture(
 }
 ```
 - user-domain 모듈에서는 테스트 시, 회원 객체 생성의 편의를 위해 userFixture 클래스를 사용해서 사용자를 생성한다.
-- 그러나 이 기능은 user-application-service에서도 테스트의 편의를 위해 사용하면 편리하다.
+- 회원을 생성할 때 편리하게 User 클래스의 도메인 규칙 코드를 호출할 필요 없이 userFixture 함수를 통해 편리하게 테스트를 위한 user를 생성할 수 있다.
+  - 그리고, 픽스쳐 함수를 통해 사용자를 생성하기 때문에 어느 방식으로 생성됐는 지 애플리케이션 전반에서 디버깅 추적에 용이해진다.
+- 그런데 이 기능은 user-domain 모듈 뿐 아니라 user-application-service 등 에서도 테스트의 편의를 위해 사용하면 편리하다.
 
-![image](https://github.com/user-attachments/assets/240be166-f7de-46c3-8d9a-744eb2b7faa5)
 
-- user-application-service 의 test 소스셋은 user-domain 의 테스트 소스셋을 의존할 수 없다.
-  - main 소스셋에 두면 의존성을 공유할 수 있기야 하겠지만, main 기능에 테스트를 위한 코드가 함께 포함되는 문제가 발생한다.
-  - 결국 test 소스셋에 두어야하는데 같은 테스트 픽스쳐 생성을 위해, 서로 다른 모듈에서 동일한 픽스쳐를 생성해서 정의해야하는 중복문제가 발생한다.
   
 ---
 
 ## 시도 : 각 모듈에서 중복 픽스쳐 정의하기
-- user-domain 의 test 소스셋에서 픽스쳐를 정의
-- user-application-service에서 픽스쳐를 정의 (중복 코드)
-- 일단 테스트는 잘 작동하겠지만, 픽스쳐가 중복되고 향후 픽스쳐 사양이 바뀌거나 하면 여러번 코드를 고쳐야한다.
+![image](https://github.com/user-attachments/assets/240be166-f7de-46c3-8d9a-744eb2b7faa5)
+
+- user-application-service 의 test 소스셋은 user-domain 의 테스트 소스셋을 의존할 수 없다.
+  - 중복문제를 어떻게 해결할 수 있을까?
+- main 소스셋에 두면 의존성을 공유할 수 있기야 하겠지만, main 기능에 테스트를 위한 코드가 함께 포함되는 문제가 발생한다.
+- 결국 test 소스셋에 두어야하는데 같은 테스트 픽스쳐 생성을 위해, 서로 다른 모듈에서 동일한 픽스쳐를 생성해서 정의해야하는 중복문제가 발생한다.
+- 테스트 픽스쳐가 여러 모듈에 중복되면 중복될 수록, 픽스쳐 사양이 바뀌게 되면 각 모듈 갯수만큼 코드를 고쳐야한다.
 
 ---
 

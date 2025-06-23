@@ -130,7 +130,7 @@ class MethodAuthorizationAspect(
 ---
 
 ## AOP란?
-![image](https://github.com/user-attachments/assets/5fefc9b8-b894-443c-aa35-e1d0162003b3)
+![image](https://github.com/user-attachments/assets/11b1d35d-8aee-4cd3-972b-25cf0250122a)
 
 - **AOP(관점 지향 프로그래밍)**은 여러 함수에서 공통적으로 관심을 갖는 **횡단 관심사(Cross-Cutting Concerns)**를 핵심 비즈니스 로직과 분리하여 모듈화할 수 있는 프로그래밍 방법론이다.
 - 핵심 로직의 코드를 복잡하게 만들지 않고도, 트랜잭션 처리, 로깅, 보안 검사와 같은 공통적인 부가 기능을 손쉽게 추가할 수 있다.

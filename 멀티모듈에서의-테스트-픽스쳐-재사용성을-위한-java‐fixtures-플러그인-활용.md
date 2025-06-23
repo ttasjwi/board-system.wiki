@@ -54,20 +54,27 @@ fun userFixture(
 ---
 
 ## 시도 : 별도의 외부 모듈에서 테스트 픽스쳐를 만들어서 공유하게 하는 방법
+![image](https://github.com/user-attachments/assets/fddbd1fd-ac35-4a63-8da1-c54e91e4a7ea)
+
 - user-domain 에서 도메인 개념을 정의
-- user-domain-fixture 모듈을 만들어 여기서 테스트 픽스쳐를 선언
-- user-application-service, user-domain 에서 user-domain-fixture 를 의존하게 하는 것은 어떨까?
+- user-domain-fixture 모듈을 만들어 main 소스셋에서 테스트 픽스쳐를 선언(userFixture)
+- user-application-service, user-domain 에서 user-domain-fixture 의 main 소스셋을 의존하게 하는 것은 어떨까?
 - 하지만 이 방법은 실패한다.
-  - user-domain-fixture 역시 user-domain 을 의존한다.
-  - user-domain 의 test 소스셋에서 user-domain-fixture 을 의존하게 하면, 모듈간 의존 순환참조가 발생하여 에러가 발생한다.
+  - user-domain-fixture 의 main 소스셋역시 user-domain 의 main 소스셋을 의존한다.
+  - user-domain 의 test 소스셋에서 user-domain-fixture 의 main 소스셋을 의존한다.
+  - 이것은 모듈간 순환참조이고, 결국 에러가 발생한다.
 
 ---
 
+## java-fixtures 플러그인 추가
+- gradle의 java-fixtures 플러그인을 사용하면, 각 모듈별로 테스트픽스쳐 소스셋(testFixtures) 를 사용할 수 있다.
+- 규칙
+  - main 소스셋은 다른 소스셋을 의존하지 않는다.
+  - test 소스셋은 같은 모듈의 main 소스셋과 testFixtures 소스셋을 의존한다.
+  - testFixtures 소스셋은 main 소스셋을 의존한다.
+  - 각 모듈들은 모듈 의존 설정을 통해 다른 모듈의 testFixtures 소스셋을 의존할 수 있다.
 
-
-
-
-
+---
 
 ## 성과
 ![image](https://github.com/user-attachments/assets/c8e88978-3679-4c78-a09d-8b036efb6fad)

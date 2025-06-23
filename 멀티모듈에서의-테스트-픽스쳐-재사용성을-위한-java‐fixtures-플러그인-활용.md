@@ -43,7 +43,7 @@ fun userFixture(
 ---
 
 ## 시도 : 각 모듈에서 중복 픽스쳐 정의하기
-![image](https://github.com/user-attachments/assets/240be166-f7de-46c3-8d9a-744eb2b7faa5)
+![image](https://github.com/user-attachments/assets/5635be30-b44b-4f9f-a2c1-640c7c2a2142)
 
 - user-application-service 의 test 소스셋은 user-domain 의 테스트 소스셋을 의존할 수 없다.
   - 중복문제를 어떻게 해결할 수 있을까?

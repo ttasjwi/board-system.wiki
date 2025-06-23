@@ -3,6 +3,13 @@
 - [프로젝트 기획](https://github.com/ttasjwi/board-system/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D)
 - [애플리케이션 내부 아키텍처 결정(with. 멀티모듈)](https://github.com/ttasjwi/board-system/wiki/%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EB%82%B4%EB%B6%80-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EA%B2%B0%EC%A0%95(with.-%EB%A9%80%ED%8B%B0%EB%AA%A8%EB%93%88))
 
+---
+
+#### 데이터베이스 모델링
+- [snowflake 기반 Id 생성](https://github.com/ttasjwi/board-system/wiki/snowflake-%EA%B8%B0%EB%B0%98-Id-%EC%83%9D%EC%84%B1)
+
+---
+
 #### 애플리케이션 기능 설계 및 구현
 - [이메일 인증 기능 설계](https://github.com/ttasjwi/board-system/wiki/%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9D%B8%EC%A6%9D-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84)
 - [회원가입 기능 설계](https://github.com/ttasjwi/board-system/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84)
@@ -62,7 +69,6 @@
 
 #### 기타
 - [AppDateTime](https://github.com/ttasjwi/board-system/wiki/AppDateTime)
-- [snowflake 기반 Id 생성](https://github.com/ttasjwi/board-system/wiki/snowflake-%EA%B8%B0%EB%B0%98-Id-%EC%83%9D%EC%84%B1)
 - [테스트 코드에 기반한 API 명세](https://github.com/ttasjwi/board-system/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C%EC%97%90-%EA%B8%B0%EB%B0%98%ED%95%9C-API-%EB%AA%85%EC%84%B8)
 - 커스텀 예외
 - 메시지/국제화

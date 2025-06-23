@@ -67,6 +67,8 @@ fun userFixture(
 ---
 
 ## java-fixtures 플러그인 추가
+![image](https://github.com/user-attachments/assets/c8e88978-3679-4c78-a09d-8b036efb6fad)
+
 - gradle의 java-fixtures 플러그인을 사용하면, 각 모듈별로 테스트픽스쳐 소스셋(testFixtures) 를 사용할 수 있다.
 - 규칙
   - main 소스셋은 다른 소스셋을 의존하지 않는다.
@@ -77,9 +79,11 @@ fun userFixture(
 ---
 
 ## 성과
-![image](https://github.com/user-attachments/assets/c8e88978-3679-4c78-a09d-8b036efb6fad)
+![image](https://github.com/user-attachments/assets/bb80be8c-8e4d-4d8a-a730-140d950699dc)
 
-- 모듈a main 소스셋에서 모듈 b 의 main 소스셋을 의존하고, 테스트 픽스쳐 소스셋에서 테스트 픽스쳐 소스셋을 의존할 수 있게 됐다.
-- 모듈b 내부에서는 textFixtures 소스셋을 활용해 테스트를 사용할 수 있다.
-
- 
+- user-domain 의 testFixtures 모듈에 userFixture 코드를 둔다. (main 소스셋을 의존하기 때문에 작성이 가능하다.)
+- user-domain 의 text 모듈은 testFixtures 모듈을 의존하기 때문에 userFixture 를 사용할 수 있다.
+- user-application-service 에서는 text 소스셋 또는 testFixtures 소스셋에서 user-domain 의 testFixtures 의존성을 가질 수 있게 설정할 수 있다.
+  - testImplementation : test 소스셋에서 다른 모듈의 testFixtures 의존
+  - testFixturesImplementation : testFixtures 소스셋에서 다른 모듈의 testFixtures 의존 (의존이 전파되어 test 소스셋에서도 사용할 수 있게 된다.)
+- userFixture 코드를 user-domain 의 textFixtures 소스셋 한 곳에 두어 여러 모듈에서 재사용할 수 있고 중복문제를 해결할 수 있게 됐다.

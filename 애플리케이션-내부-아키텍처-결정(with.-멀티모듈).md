@@ -137,6 +137,8 @@
 
 - `web-adapter` 에 위치한 `~~~Controller` 는 `application-input-port` 에 위치한 `~~UseCase` 를 호출한다.
 - `application-service` 에 위치한 `~~~ApplicationService` 는 `~~~UseCase` 를 구현했다.
-  - `~~~ApplicationService` 는 기본적으로 요청을 애플리케이션 명령으로 변환하는 `~~~CommandMapper`, 명령을 처리하는 `~~~Processor` 를 통해 요청을 처리한다.
+- `~~~ApplicationService` 는 기본적으로 요청을 애플리케이션 명령으로 변환하는 `~~~CommandMapper`, 명령을 처리하는 `~~~Processor` 를 통해 요청을 처리한다.
+- `application-service` 의 기능들은 `domain` 에 위치한 도메인 개념, 정책에 기반하여 동작하고, 애플리케이션 기능 구현을 위해 외부 기술이 필요할 경우 `application-output-port` 에 위치한 `~~~~Port` 들을 사용하여 외부 기능을 사용한다.
+- `application-output-port` 의 포트 인터페이스를 `database-dapter`, `redis-adapter` 와 같은 외부 어댑터에서 구현한다.
 
 ---

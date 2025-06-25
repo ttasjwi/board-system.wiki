@@ -135,4 +135,8 @@
 ## 모듈간 관계
 ![image](https://github.com/user-attachments/assets/2bb83336-0fcd-43de-bba3-f60040474b8e)
 
+- `web-adapter` 에 위치한 `~~~Controller` 는 `application-input-port` 에 위치한 `~~UseCase` 를 호출한다.
+- `application-service` 에 위치한 `~~~ApplicationService` 는 `~~~UseCase` 를 구현했다.
+  - `~~~ApplicationService` 는 기본적으로 요청을 애플리케이션 명령으로 변환하는 `~~~CommandMapper`, 명령을 처리하는 `~~~Processor` 를 통해 요청을 처리한다.
+
 ---

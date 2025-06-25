@@ -69,6 +69,16 @@
 
 ---
 
+## ELB 에 HTTPS 적용
+![image](https://github.com/user-attachments/assets/8a037c09-6dc7-4795-b8e9-d9d66585116d)
+
+- ELB 로 돌아와서, 리스너 추가 클릭
+
+![image](https://github.com/user-attachments/assets/12865347-fef2-467a-a4a9-781e91e3da90)
+
+![image](https://github.com/user-attachments/assets/cfee6067-6139-4e54-b0e2-608e4b1cce49)
+
+위와 같이 설정하면 HTTPS가 한 5초 정도 있다가 바로 적용된다. 
 
 
 

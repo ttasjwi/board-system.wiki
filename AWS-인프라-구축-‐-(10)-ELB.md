@@ -11,6 +11,11 @@
 
 ---
 
+## EC2 인바운드 규칙 수정
+- EC2의 80번 포트 접근 설정에서, ELB 보안그룹을 허용
+
+---
+
 ## ELB 생성
 ![image](https://github.com/user-attachments/assets/ff2b9eb8-c776-45e5-a678-47be6821f559)
 

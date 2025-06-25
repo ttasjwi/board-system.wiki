@@ -47,3 +47,12 @@
   - 만약 요청을 보냈는데 200번대의 응답이 날라오지 않는다면 서버가 고장났다고 판단해서, ELB가 고장났다고 판단한 EC2 인스턴스로는 요청(트래픽)을 보내지 않는다. 
   - 이러한 작동 과정을 통해 조금 더 효율적인 요청(트래픽)의 분배가 가능해진다.
 - 헬스체크 api 이다. 우리 서비스에서는 `/api/v1/deploy/health-check` API 를 별도로 만들어놨고, 이곳을 통해 Health-Check 를 하면 된다.
+
+![image](https://github.com/user-attachments/assets/c84d3143-c790-4e14-880e-2e676f37429b)
+
+- 만들어둔 EC2를 선택하고, 대상으로 등록한다.
+
+![image](https://github.com/user-attachments/assets/43acb6e7-3a64-4655-b881-b79d47545a46)
+
+- 다시 돌아와서, 대상그룹 연결.
+- 다른 옵션은 건들지 않고 생성.

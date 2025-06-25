@@ -57,7 +57,19 @@
 ## HTTPS 인증서 발급
 - AWS Certificate Manager 로 들어가 인증서 요청 버튼
 - 퍼블릭 인증서 요청
-- 
+
+![image](https://github.com/user-attachments/assets/f3397b57-1b05-4de2-9765-e7f69477980a)
+
+- 인증서를 발급받았다면, Route 53 에서 레코드 생성 클릭.
+- 이 과정을 거치고 기다리면 HTTPS 인증서가 내가 가진 도메인인지 검증한다.
+
+![image](https://github.com/user-attachments/assets/d32fa0e8-af27-4c5d-a608-95e4628804b0)
+
+- 검증이 완료되면 이렇게 검증된다. (3분-10분 소요)
+
+---
+
+
 
 
 

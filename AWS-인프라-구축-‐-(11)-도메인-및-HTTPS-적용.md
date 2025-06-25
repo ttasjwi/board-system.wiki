@@ -55,6 +55,8 @@
 ---
 
 ## HTTPS 인증서 발급
+![image](https://github.com/user-attachments/assets/df54b289-bbfc-4301-b8b7-6ef0964a1d8f)
+
 - AWS Certificate Manager 로 들어가 인증서 요청 버튼
 - 퍼블릭 인증서 요청
 

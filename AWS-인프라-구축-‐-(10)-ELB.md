@@ -61,3 +61,17 @@
 
 - 다시 돌아와서, 대상그룹 연결.
 - 다른 옵션은 건들지 않고 생성.
+
+![image](https://github.com/user-attachments/assets/17154ab6-a586-4d75-862e-4471f84b5421)
+
+- 로드밸런서가 활성화되는 것을 확인한다.
+- DNS 이름을 확인한다.
+
+![image](https://github.com/user-attachments/assets/893f35f7-9439-4cee-84ef-3611eb8417db)
+
+
+- 실제 DNS 80번 포트를 통해 접근하면 API 호출에 성공한다.
+
+---
+
+

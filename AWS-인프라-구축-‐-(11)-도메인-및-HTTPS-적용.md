@@ -60,6 +60,7 @@
 ![image](https://github.com/user-attachments/assets/df54b289-bbfc-4301-b8b7-6ef0964a1d8f)
 
 - AWS Certificate Manager 로 들어가 인증서 요청 버튼
+- `board-system.site`, `*.board-system.site` 로 등록
 - 퍼블릭 인증서 요청
 
 ![image](https://github.com/user-attachments/assets/f3397b57-1b05-4de2-9765-e7f69477980a)
@@ -83,6 +84,19 @@
 ![image](https://github.com/user-attachments/assets/cfee6067-6139-4e54-b0e2-608e4b1cce49)
 
 위와 같이 설정하면 HTTPS가 한 5초 정도 있다가 바로 적용된다. 
+
+
+---
+
+## HTTP 접근에 대해서도 HTTPS 적용
+![image](https://github.com/user-attachments/assets/d9328bd2-dcd1-4817-b446-3ce8ce567dce)
+
+![image](https://github.com/user-attachments/assets/692c9b47-7c9a-4002-81a2-06a1b14ff47a)
+
+
+- 80번 포트 리스너 삭제
+
+
 
 
 

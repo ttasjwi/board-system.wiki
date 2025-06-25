@@ -21,3 +21,12 @@
 ## Route53 에 도메인 등록
 ![image](https://github.com/user-attachments/assets/b2ff5415-fcd8-45cf-9837-a1f4bab579ad)
 
+![image](https://github.com/user-attachments/assets/abe97fe4-6eb1-49e8-b008-1415b04e5918)
+
+- 호스팅 영역 생성 : 아까 구입해둔 도메인 지정
+
+![image](https://github.com/user-attachments/assets/90489e17-abf6-4ddc-b90d-093b7743c3ed)
+
+- 레코드 생성
+
+

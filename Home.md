@@ -48,7 +48,8 @@
 - [AWS 인프라 구축 - (7) ElastiCache](https://github.com/ttasjwi/board-system/wiki/AWS-%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%B6%95-%E2%80%90-(7)-ElastiCache)
 - [AWS 인프라 구축 ‐ (8) ElastiCache에 데이터 삽입(EC2 준비 필요)](https://github.com/ttasjwi/board-system/wiki/AWS-%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%B6%95-%E2%80%90-(8)-ElastiCache%EC%97%90-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%BD%EC%9E%85(EC2-%EC%A4%80%EB%B9%84-%ED%95%84%EC%9A%94))
 - [AWS 인프라 구축 ‐ (9) EC2](https://github.com/ttasjwi/board-system/wiki/AWS-%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%B6%95-%E2%80%90-(9)-EC2)
-- [AWS 인프라 구축 - (10) 도메인 및 HTTPS 적용](https://github.com/ttasjwi/board-system/wiki/AWS-%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%B6%95-%E2%80%90-(10)-%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%B0%8F-HTTPS-%EC%A0%81%EC%9A%A9)
+- [AWS 인프라 구축 - (10) ELB](https://github.com/ttasjwi/board-system/wiki/AWS-%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%B6%95-%E2%80%90-(10)-ELB)
+- [AWS 인프라 구축 ‐ (11) 도메인 및 HTTPS 적용](https://github.com/ttasjwi/board-system/wiki/AWS-%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%B6%95-%E2%80%90-(11)-%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%B0%8F-HTTPS-%EC%A0%81%EC%9A%A9)
 
 #### 지속적 통합, 지속적 배포(CI/CD)
 - [지속적 통합, 지속적 배포 ‐ (1) 필요성, 기술 선택, 설계](https://github.com/ttasjwi/board-system/wiki/%EC%A7%80%EC%86%8D%EC%A0%81-%ED%86%B5%ED%95%A9,-%EC%A7%80%EC%86%8D%EC%A0%81-%EB%B0%B0%ED%8F%AC-%E2%80%90-(1)-%ED%95%84%EC%9A%94%EC%84%B1,-%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D,-%EC%84%A4%EA%B3%84)

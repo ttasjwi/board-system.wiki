@@ -27,6 +27,8 @@
 
 ![image](https://github.com/user-attachments/assets/90489e17-abf6-4ddc-b90d-093b7743c3ed)
 
+![image](https://github.com/user-attachments/assets/3d57adff-b28d-4770-9d0d-322365f34874)
+
 - 레코드 생성
 
 ![image](https://github.com/user-attachments/assets/f1a838db-3f4d-4104-97d4-896464cad72f)

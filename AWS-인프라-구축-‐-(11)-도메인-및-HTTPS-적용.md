@@ -18,7 +18,7 @@
 
 ---
 
-## Route53 에 도메인 등록
+## Route53 를 통해, 도메인-ELB 연결
 ![image](https://github.com/user-attachments/assets/b2ff5415-fcd8-45cf-9837-a1f4bab579ad)
 
 ![image](https://github.com/user-attachments/assets/abe97fe4-6eb1-49e8-b008-1415b04e5918)
@@ -38,4 +38,26 @@
   - **CNAME 레코드**
     - 도메인을 **특정 도메인 주소에 연결시키고 싶을 때 사용**하는 레코드 유형이다. 
     - 만약 CNAME 레코드의 값으로 `www.naver.com`을 적었다고 가정하자. 그러면 해당 도메인으로 접속했을 때, `www.naver.com`으로 연결되어 이동한다.
+
+![image](https://github.com/user-attachments/assets/72ef41b5-e210-40df-b53d-cf402fa875a7)
+
+- AWS 는 NS 를 통해 네임서버들을 제공하고 있는데
+
+
+![image](https://github.com/user-attachments/assets/228fcb64-3fa8-4708-927a-64806521ca87)
+
+- 가비아의 네임서버 설정에서 1~4차까지를 위의 네임서버로 변경한다.
+
+![image](https://github.com/user-attachments/assets/5d35652f-a621-4102-b422-e8516a51213f)
+
+- 여기까지 하면 일단 `api.board-system.site` 로 접속이 되는 것을 확인할 수 있다.
+
+---
+
+## HTTPS 인증서 발급
+- AWS Certificate Manager 로 들어가 인증서 요청 버튼
+- 퍼블릭 인증서 요청
+- 
+
+
 
